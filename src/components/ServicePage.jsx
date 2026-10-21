@@ -85,8 +85,6 @@ const ServicePage = ({ service, slug }) => {
                   alt={service.name}
                 />
               </div>
-              <div className="service-hero-image-offset-one" />
-              <div className="service-hero-image-offset-two" />
             </motion.div>
           </div>
         </div>
@@ -121,7 +119,6 @@ const ServicePage = ({ service, slug }) => {
                     loading="lazy"
                   />
                 </div>
-                <div className="service-section-image-floating" />
               </div>
             </motion.article>
           ))}
