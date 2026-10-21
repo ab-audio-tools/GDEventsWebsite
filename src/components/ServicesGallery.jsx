@@ -12,7 +12,7 @@ const svcItems = [
   { img: getAssetPath('/images/concert.webp'),                                         cat: 'Audio · Luci · Video', title: 'Concerti',       slug: 'concerti' },
   { img: getAssetPath('/images/illum_arch.webp'),                                      cat: 'Illuminazione',        title: 'Architetturale', slug: 'illuminazione-architetturale' },
   { img: getAssetPath('/images/stand_fiera.webp'),                                     cat: 'Fiere · Retail',       title: 'Stand fieristici', slug: 'stand-fieristici' },
-  { img: getAssetPath('/images/produzione_eventi.webp'),                               cat: 'Regia tecnica',        title: 'Produzione',     slug: 'produzione-eventi' },
+  { img: 'https://images.unsplash.com/photo-1614886205583-92fe9eaa38fb?w=1600&q=80', cat: 'Regia tecnica',        title: 'Produzione',     slug: 'produzione-eventi' },
   { img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=80', cat: 'Corporate',            title: 'Eventi aziendali', slug: 'eventi-aziendali' },
   { img: 'https://images.unsplash.com/photo-1558970439-add78fc68990?q=80&w=1600',    cat: 'Spettacolo dal vivo',  title: 'Teatro',         slug: 'teatro' },
   { img: getAssetPath('/images/wedding-night.jpg'),                                    cat: 'Matrimoni · Feste',    title: 'Eventi privati', slug: 'eventi-privati' },
