@@ -1,0 +1,93 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: rgba(7, 8, 16, 0.62);
+  border-top: 1px solid rgba(117, 70, 232, 0.25);
+  /* autoprefixer: off */
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+  /* autoprefixer: on */
+  padding: 16px var(--gutter, clamp(1rem, 3vw, 3.5rem));
+}
+
+.cookie-banner__inner {
+  max-width: var(--container, 1600px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.cookie-banner__text {
+  flex: 1 1 300px;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-sm, 0.9375rem);
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cookie-banner__link {
+  color: var(--gde-accent, #7546E8);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cookie-banner__link:hover {
+  color: #fff;
+}
+
+.cookie-banner__actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.cookie-banner__btn {
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-xs, 0.875rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: var(--radius-pill, 999px);
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  border: none;
+}
+
+.cookie-banner__btn--primary {
+  background: var(--gde-accent, #7546E8);
+  color: #fff;
+}
+
+.cookie-banner__btn--primary:hover {
+  box-shadow: 0 0 24px rgba(117, 70, 232, 0.5);
+}
+
+.cookie-banner__btn--secondary {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cookie-banner__btn--secondary:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 600px) {
+  .cookie-banner__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .cookie-banner__actions {
+    justify-content: flex-end;
+  }
+}

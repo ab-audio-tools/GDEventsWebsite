@@ -28,17 +28,21 @@ const Blog = () => {
   };
 
   return (
-    <section id="blog" className="blog-section" ref={ref}>
+    <section id="blog" className="section blog-section" ref={ref}>
+      <div className="shell">
       <motion.div
-        className="blog-header"
+        className="section__head"
         initial={{ opacity: 0, y: prefersReducedMotion ? 0 : 30 }}
         animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: prefersReducedMotion ? 0 : 30 }}
         transition={{ duration: prefersReducedMotion ? 0 : DURATION.normal, ease: EASE.out }}
       >
-        {/* A6: h2 semantico per heading di sezione */}
-        <h2 className="blog-heading-text"><span className="color">Blog</span></h2>
-        {/* C5: descrizione aggiornata — più specifica e orientata al lettore */}
-        <p>Guide tecniche e consigli pratici per chi organizza eventi.</p>
+        <p className="section__eyebrow">
+          <span className="eyebrow-num">03</span> Blog
+        </p>
+        <h2 className="section__title">
+          Guide tecniche, <em>consigli pratici</em>.
+        </h2>
+        <p className="section__lead">Per chi organizza eventi — dal service tecnico alla regia.</p>
       </motion.div>
 
       <div className="blog-grid">
@@ -83,6 +87,7 @@ const Blog = () => {
             </button>
           </motion.article>
         ))}
+      </div>
       </div>
     </section>
   );

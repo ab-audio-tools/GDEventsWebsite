@@ -1,26 +1,148 @@
+/* ============================================================
+   Cinematic loader — lighting rig powering up
+   ============================================================ */
+
 #loader {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: var(--gde-void, #070810);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  height: 100vh;
-  width: 100vw;
-  position: fixed;
-  z-index: 100;
-  font-family: 'Space Grotesk', sans-serif;
-  background-color: #060c1f;
-  color: #ffffff;
-  font-size: 70px;
+}
+
+.loader__glow {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 300px;
+  background: radial-gradient(ellipse, rgba(117,70,232,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.loader__core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- Logo ---- */
+.loader__logo {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader__logo img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  filter: brightness(0) invert(1) drop-shadow(0 0 10px rgba(117,70,232,0.5));
+  position: relative;
+  z-index: 1;
+}
+
+.loader__halo {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 1px solid rgba(117,70,232,0.4);
+  animation: halo-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes halo-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50%       { opacity: 0.8; transform: scale(1.12); box-shadow: 0 0 24px rgba(117,70,232,0.35); }
+}
+
+/* ---- Wordmark ---- */
+.loader__wm {
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
   font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gde-text-strong, #fff);
 }
 
-#loader .color {
-  color: #00d4ff;
-  text-shadow: 0 0 30px rgba(0, 212, 255, 0.8);
+/* ---- Truss bar ---- */
+.loader__truss {
+  width: 220px;
+  position: relative;
+  margin-top: 0.25rem;
 }
 
-@media (max-width: 768px) {
-  #loader {
-    font-size: 50px;
-  }
+.loader__bar {
+  display: block;
+  width: 100%;
+  height: 4px;
+  background: var(--gde-surface-2, #1A1B38);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.loader__bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: calc(var(--p, 0) * 100%);
+  background: linear-gradient(90deg, var(--gde-accent, #7546E8), var(--gde-vodka, #C8B3F6));
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(117,70,232,0.5);
+  transition: width 0.03s linear;
+}
+
+.loader__fixtures {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 2px 0;
+}
+
+.loader__fixtures i {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gde-surface-3, #232347);
+  transition: background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.loader__fixtures i.on {
+  background: var(--gde-vodka, #C8B3F6);
+  box-shadow: 0 0 8px var(--gde-accent, #7546E8);
+}
+
+/* ---- Meta ---- */
+.loader__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 220px;
+  margin-top: 0.125rem;
+}
+
+.loader__target {
+  font-family: var(--font-mono, 'Space Mono', monospace);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gde-text-faint, rgba(255,255,255,0.28));
+}
+
+.loader__pct {
+  font-family: var(--font-mono, 'Space Mono', monospace);
+  font-size: 0.625rem;
+  letter-spacing: 0.06em;
+  color: var(--gde-accent, #7546E8);
 }

@@ -10,20 +10,20 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #00d4ff;
+  background: var(--accent);
   border-radius: 4px;
   width: 4px;
   transition: all 0.4s ease;
 }
 
 ::-webkit-scrollbar-track {
-  background: #060c1f;
+  background: var(--void);
   border-radius: 4px;
   width: 4px;
 }
 
 html {
-  background: #060c1f;
+  background: var(--void);
   scroll-behavior: auto;
   overflow-x: hidden;
   overflow-y: auto;
@@ -36,13 +36,14 @@ html {
 
 body {
   /* A2: rimosso user-select:none — impediva la selezione del testo su tutto il sito */
-  height: 100%;
+  /* B3: min-height invece di height:100% — lascia html/window come scroll container
+     così window.scrollY e window.scrollTo() funzionano correttamente */
+  min-height: 100%;
   overflow-x: hidden;
-  overflow-y: auto;
   width: 100%;
   max-width: 100vw;
-  background: #060c1f;
-  font-family: 'Space Grotesk', sans-serif;
+  background: var(--void);
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
   color: #ffffff;
   position: relative;
 }
@@ -52,7 +53,6 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
-.subtitle,
 .service-hero-overview,
 .service-hero-lead {
   text-wrap: pretty;
@@ -78,10 +78,22 @@ h1, h2, h3, h4 {
   border: 0;
 }
 
-/* Color accent */
-.color {
-  color: #00d4ff;
-  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+/* ── Pagina 404 e grazie ─────────────────────────────────────────────────── */
+.cta-button {
+  background: var(--accent, #7546E8);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-pill, 999px);
+  padding: 14px 32px;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: box-shadow 0.2s, opacity 0.2s;
+}
+.cta-button:hover {
+  box-shadow: 0 0 28px rgba(117, 70, 232, 0.45);
 }
 
 /* ── Pagina 404 ──────────────────────────────────────────────────────────── */
@@ -93,15 +105,15 @@ h1, h2, h3, h4 {
   justify-content: center;
   text-align: center;
   padding: 40px 24px;
-  background: #060c1f;
+  background: #070810;
 }
 
 .not-found-code {
   font-size: clamp(80px, 20vw, 160px);
   font-weight: 700;
   line-height: 1;
-  color: #00d4ff;
-  text-shadow: 0 0 40px rgba(0, 212, 255, 0.4);
+  color: #7546E8;
+  text-shadow: 0 0 40px rgba(117, 70, 232, 0.4);
   margin-bottom: 16px;
 }
 
@@ -128,20 +140,26 @@ h1, h2, h3, h4 {
 }
 
 .not-found-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
   background: transparent;
-  border: none;
-  color: #00d4ff;
-  font-size: 15px;
-  font-family: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--radius-pill, 999px);
+  color: var(--gde-text, rgba(255, 255, 255, 0.87));
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-sm, 0.9375rem);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   cursor: pointer;
-  padding: 8px 0;
-  transition: opacity 0.2s ease;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  transition: border-color var(--dur-fast, 0.18s), color var(--dur-fast, 0.18s);
 }
 
 .not-found-secondary:hover {
-  opacity: 0.75;
+  border-color: var(--gde-vodka, #E8E0FF);
+  color: var(--gde-vodka, #E8E0FF);
 }
 
 /* Elemento <main> semantico — display:contents preserva il layout esistente */
@@ -154,13 +172,13 @@ h1, h2, h3, h4 {
   position: absolute;
   top: -48px;
   left: 16px;
-  background: #00d4ff;
-  color: #060c1f;
+  background: var(--accent);
+  color: var(--void);
   padding: 8px 16px;
   border-radius: 0 0 8px 8px;
   text-decoration: none;
   font-weight: 600;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
   font-size: 0.9rem;
   z-index: 9999;
   transition: top 0.2s ease;

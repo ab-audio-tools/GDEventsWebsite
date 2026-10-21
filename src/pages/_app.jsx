@@ -26,13 +26,15 @@
 
 import { useState, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { Space_Grotesk } from 'next/font/google';
+import { Space_Grotesk, Bodoni_Moda, Space_Mono } from 'next/font/google';
 import Navigation from '../components/Navigation';
 import Loader from '../components/Loader';
 import Cursor from '../components/Cursor';
 import WhatsAppButton from '../components/WhatsAppButton';
+import CookieBanner from '../components/CookieBanner';
 
 // CSS globali — tutti centralizzati qui (vedi nota sopra)
+import '../styles/tokens.css';
 import '../styles/index.css';
 import '../styles/App.css';
 import '../styles/Blog.css';
@@ -43,10 +45,13 @@ import '../styles/Footer.css';
 import '../styles/Header.css';
 import '../styles/Loader.css';
 import '../styles/Navigation.css';
-import '../styles/SectionDivider.css';
 import '../styles/ServicePage.css';
+import '../styles/ServicesSidebar.css';
 import '../styles/Services.css';
+import '../styles/CookieBanner.css';
+import '../styles/Legal.css';
 import '../styles/ServicesGallery.css';
+import '../styles/Showreel.css';
 import '../styles/WhatsAppButton.css';
 
 /**
@@ -60,6 +65,22 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
   display: 'swap',
+  variable: '--font-sans',
+});
+
+const bodoniModa = Bodoni_Moda({
+  subsets: ['latin'],
+  weight: ['400', '600'],
+  style: ['normal', 'italic'],
+  display: 'swap',
+  variable: '--font-display',
+});
+
+const spaceMono = Space_Mono({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+  display: 'swap',
+  variable: '--font-mono',
 });
 
 /**
@@ -70,23 +91,56 @@ const spaceGrotesk = Space_Grotesk({
  * @param {object} pageProps - Props pre-fetchate da getStaticProps
  * @returns {JSX.Element}
  */
+const GA_ID = 'G-TF90EZE3NB';
+
+function loadGA() {
+  if (typeof window === 'undefined' || window.__gaLoaded) return;
+  window.__gaLoaded = true;
+  const script = document.createElement('script');
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+  script.async = true;
+  document.head.appendChild(script);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID);
+}
+
 export default function App({ Component, pageProps }) {
-  const [isLoading, setIsLoading] = useState(true);
+  // Parte da false: il loader NON finisce nell'HTML statico generato a build time.
+  // Questo elimina il flash su ogni reload per i visitatori di ritorno (hydration mismatch).
+  // Il loader viene aggiunto via useEffect solo alla prima visita della sessione.
+  const [isLoading, setIsLoading] = useState(false);
 
   useEffect(() => {
-    // Disabilita il ripristino automatico della posizione di scroll
-    // per evitare salti visivi al ritorno su una pagina visitata
     if ('scrollRestoration' in window.history) {
       window.history.scrollRestoration = 'manual';
     }
-    // Loader visibile per 300ms — tempo minimo per evitare flash di contenuto
-    const timer = setTimeout(() => setIsLoading(false), 300);
+    let alreadySeen = false;
+    try { alreadySeen = !!sessionStorage.getItem('gde_loaded'); } catch {}
+    if (alreadySeen) return;
+    // Prima visita: mostra il loader. La key viene settata quando il loader esce,
+    // così in React Strict Mode (dev) il timer cancellato non imposta mai la key
+    // e il secondo effect la gestisce correttamente.
+    setIsLoading(true);
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+      try { sessionStorage.setItem('gde_loaded', '1'); } catch {}
+    }, 1500);
     return () => clearTimeout(timer);
   }, []);
 
+  useEffect(() => {
+    try {
+      if (localStorage.getItem('gde_cookie_consent') === 'granted') loadGA();
+    } catch {}
+    const handler = () => loadGA();
+    window.addEventListener('gde:consent:granted', handler);
+    return () => window.removeEventListener('gde:consent:granted', handler);
+  }, []);
+
   return (
-    // spaceGrotesk.className inietta @font-face per Space Grotesk self-hosted
-    <div id="all" className={spaceGrotesk.className}>
+    <div id="all" className={`${spaceGrotesk.className} ${spaceGrotesk.variable} ${bodoniModa.variable} ${spaceMono.variable}`}>
       {/* C5: skip-to-content link (WCAG 2.4.1) — visibile solo al focus da tastiera */}
       <a href="#main-content" className="skip-link">
         Vai al contenuto principale
@@ -101,6 +155,7 @@ export default function App({ Component, pageProps }) {
         <Component {...pageProps} />
       </main>
       <WhatsAppButton />
+      <CookieBanner />
     </div>
   );
 }

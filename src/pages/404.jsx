@@ -36,7 +36,7 @@ export default function NotFoundPage() {
           </button>
           <button
             className="not-found-secondary"
-            onClick={() => router.push('/#contact')}
+            onClick={() => router.push('/#contatti')}
           >
             Oppure raccontaci il tuo evento →
           </button>

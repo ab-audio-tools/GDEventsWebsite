@@ -29,6 +29,7 @@ import { faqData } from '../data/faqData';
 // ssr:true (default) → server-rendered nell'HTML statico, nessun layout shift
 const Services = dynamic(() => import('../components/Services'));
 const ServicesGallery = dynamic(() => import('../components/ServicesGallery'));
+const Showreel = dynamic(() => import('../components/Showreel'));
 const Blog = dynamic(() => import('../components/Blog'));
 const Contact = dynamic(() => import('../components/Contact'));
 const Footer = dynamic(() => import('../components/Footer'));
@@ -83,6 +84,7 @@ export default function HomePage() {
       <Header />
       <Services />
       <ServicesGallery />
+      <Showreel />
       <Blog />
       <Contact />
       <Footer />

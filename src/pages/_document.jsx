@@ -11,24 +11,9 @@ export default function Document() {
           href="/images/illum_arch.webp"
           type="image/webp"
         />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
-        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-TF90EZE3NB"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-TF90EZE3NB');
-            `,
-          }}
-        />
-        <meta name="theme-color" content="#00d4ff" />
-        <link rel="icon" href="/favicon.png" />
+        <meta name="theme-color" content="#7546E8" />
+        <link rel="icon" type="image/png" href="/favicon.png" />
+        <link rel="apple-touch-icon" href="/favicon.png" />
       </Head>
       <body>
         <Main />

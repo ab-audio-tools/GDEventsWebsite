@@ -1,6 +1,6 @@
 .service-page {
-  padding-top: 120px; /* spazio sotto la navbar */
-  background: radial-gradient(circle at top left, #091329 0%, #060c1f 45%, #020511 100%);
+  padding-top: 120px;
+  background: var(--gde-void, #070810);
   color: #ffffff;
   min-height: 100vh;
 }
@@ -9,9 +9,9 @@
 .service-hero-inner,
 .service-sections-inner,
 .service-bottom-cta-inner {
-  max-width: 1200px;
+  max-width: var(--container, 1600px);
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 var(--gutter, clamp(1rem, 3vw, 3.5rem));
 }
 
 .service-hero {
@@ -29,31 +29,42 @@
 }
 
 .service-hero-text h1 {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 3.4rem;
-  line-height: 1.05;
+  font-family: var(--font-display, 'Bodoni Moda', serif);
+  font-optical-sizing: auto;
+  font-variation-settings: 'opsz' 11;
+  font-style: normal;
+  font-size: var(--text-display-l, clamp(2.75rem, 6vw, 5.5rem));
+  font-weight: 600;
+  line-height: var(--leading-snug, 1.18);
+  letter-spacing: var(--tracking-tight, -0.02em);
   margin-bottom: 16px;
 }
 
 .service-category {
-  font-size: 0.9rem;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-xs, 0.875rem);
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: #00d4ff;
+  letter-spacing: var(--tracking-wider, 0.18em);
+  color: var(--gde-accent, #7546E8);
   margin-bottom: 10px;
 }
 
 .service-hero-lead {
-  font-size: 1.1rem;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-md, 1.1875rem);
+  font-weight: 300;
+  line-height: var(--leading-relaxed, 1.7);
   color: rgba(255, 255, 255, 0.88);
   margin-bottom: 12px;
 }
 
 .service-hero-overview {
-  font-size: 0.98rem;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-sm, 1rem);
   color: rgba(255, 255, 255, 0.75);
   margin-bottom: 22px;
-  line-height: 1.7;
+  line-height: var(--leading-relaxed, 1.7);
 }
 
 .service-hero-highlights {
@@ -69,7 +80,7 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  font-size: 0.95rem;
+  font-size: var(--text-sm, 1rem);
   color: rgba(255, 255, 255, 0.8);
 }
 
@@ -77,33 +88,42 @@
   width: 8px;
   height: 8px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #00d4ff, #7af3ff);
+  background: linear-gradient(135deg, #7546E8, #7af3ff);
   margin-top: 6px;
   flex-shrink: 0;
 }
 
 .service-cta-button {
   margin-top: 4px;
-  padding: 12px 26px;
-  border-radius: 999px;
-  border: 1px solid #00d4ff;
-  background: rgba(6, 12, 31, 0.4);
-  color: #00d4ff;
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  transition: all 0.3s ease;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background: var(--gde-accent, #7546E8);
+  color: #fff;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-sm, 0.9375rem);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: var(--radius-pill, 999px);
+  cursor: pointer;
+  transition: box-shadow var(--dur-fast, 0.18s), transform var(--dur-fast, 0.18s);
 }
 
 .service-cta-button:hover {
-  background: #00d4ff;
-  color: #060c1f;
-  box-shadow: 0 0 30px rgba(0, 212, 255, 0.7);
+  box-shadow: var(--glow-lg, 0 0 56px rgba(117,70,232,0.45));
+  transform: translateY(-2px);
+}
+
+.service-cta-button .cta-arr {
+  display: inline-block;
+  transition: transform var(--dur-fast, 0.18s);
+}
+
+.service-cta-button:hover .cta-arr {
+  transform: translateX(5px);
 }
 
 .service-hero-media {
@@ -137,9 +157,9 @@
 .service-hero-image-offset-two {
   position: absolute;
   border-radius: 20px;
-  border: 1px solid rgba(0, 212, 255, 0.45);
+  border: 1px solid rgba(117, 70, 232, 0.45);
   backdrop-filter: blur(18px);
-  background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.14), rgba(6, 12, 31, 0.85));
+  background: radial-gradient(circle at top left, rgba(117, 70, 232, 0.14), rgba(7, 8, 16, 0.85));
 }
 
 .service-hero-image-offset-one {
@@ -187,13 +207,19 @@
 }
 
 .service-section-text h2 {
-  font-size: 2rem;
+  font-family: var(--font-display, 'Bodoni Moda', serif);
+  font-size: var(--text-display-s, clamp(1.6rem, 2.6vw, 2.25rem));
+  font-weight: 600;
+  font-style: normal;
+  line-height: var(--leading-snug, 1.18);
+  letter-spacing: var(--tracking-tight, -0.02em);
   margin-bottom: 14px;
 }
 
 .service-section-text p {
-  font-size: 0.98rem;
-  line-height: 1.8;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-md, 1.1875rem);
+  line-height: var(--leading-relaxed, 1.7);
   color: rgba(255, 255, 255, 0.78);
 }
 
@@ -233,8 +259,8 @@
   right: -18px;
   bottom: -20px;
   border-radius: 18px;
-  border: 1px solid rgba(0, 212, 255, 0.4);
-  background: linear-gradient(145deg, rgba(0, 212, 255, 0.16), rgba(6, 12, 31, 0.9));
+  border: 1px solid rgba(117, 70, 232, 0.4);
+  background: linear-gradient(145deg, rgba(117, 70, 232, 0.16), rgba(7, 8, 16, 0.9));
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
 }
 
@@ -251,19 +277,24 @@
 .service-bottom-cta-inner {
   border-radius: 26px;
   padding: 36px 32px;
-  background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.18), rgba(6, 12, 31, 0.96));
-  border: 1px solid rgba(0, 212, 255, 0.4);
+  background: radial-gradient(circle at top left, rgba(117, 70, 232, 0.18), rgba(7, 8, 16, 0.96));
+  border: 1px solid rgba(117, 70, 232, 0.4);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
   text-align: left;
 }
 
 .service-bottom-cta-inner h2 {
-  font-size: 2.1rem;
+  font-family: var(--font-display, 'Bodoni Moda', serif);
+  font-size: var(--text-display-s, clamp(1.6rem, 2.6vw, 2.25rem));
+  font-weight: 600;
+  font-style: normal;
+  line-height: var(--leading-snug, 1.18);
   margin-bottom: 10px;
 }
 
 .service-bottom-cta-inner p {
-  font-size: 0.98rem;
+  font-family: var(--font-sans, 'Space Grotesk', sans-serif);
+  font-size: var(--text-md, 1.1875rem);
   color: rgba(255, 255, 255, 0.78);
   margin-bottom: 18px;
   max-width: 560px;
@@ -296,8 +327,15 @@
 }
 
 .service-back-button:hover {
-  border-color: #00d4ff;
-  color: #00d4ff;
+  border-color: #7546E8;
+  color: #7546E8;
+}
+
+/* Sidebar offset — evita che il contenuto finisca sotto la sidebar fissa */
+@media (min-width: 1600px) {
+  .service-page {
+    padding-right: 260px;
+  }
 }
 
 /* Responsive */
@@ -322,17 +360,8 @@
     order: initial;
   }
 
-  .service-page-inner,
-  .service-hero-inner,
-  .service-sections-inner,
-  .service-bottom-cta-inner {
-    padding: 0 24px;
-  }
-
-  /* Aggiunge margine laterale alla card CTA e ripristina il padding verticale
-     perso per via del gruppo selector sopra */
   .service-bottom-cta {
-    padding: 10px 24px 50px;
+    padding: 10px 0 50px;
   }
 
   .service-bottom-cta-inner {
@@ -345,45 +374,12 @@
     padding-top: 100px;
   }
 
-  .service-page-inner,
-  .service-hero-inner,
-  .service-sections-inner,
-  .service-bottom-cta-inner {
-    padding: 0 20px;
-  }
-
   .service-hero {
     padding: 20px 0 40px;
   }
 
-  .service-hero-text h1 {
-    font-size: 2rem;
-    margin-bottom: 12px;
-  }
-
-  .service-category {
-    font-size: 0.8rem;
-    margin-bottom: 8px;
-  }
-
-  .service-hero-lead {
-    font-size: 1rem;
-    margin-bottom: 10px;
-  }
-
-  .service-hero-overview {
-    font-size: 1rem;
-    margin-bottom: 18px;
-  }
-
-  .service-hero-highlights li {
-    font-size: 1rem;
-  }
-
   .service-cta-button {
-    padding: 10px 20px;
     min-height: 44px;
-    font-size: 0.9rem;
   }
 
   .service-hero-media {
@@ -409,32 +405,13 @@
     order: initial;
   }
 
-  .service-section-text h2 {
-    font-size: 1.6rem;
-    margin-bottom: 12px;
-  }
-
-  .service-section-text p {
-    font-size: 1rem;
-  }
-
   .service-bottom-cta {
-    padding: 10px 16px 50px;
+    padding: 10px 0 50px;
   }
 
   .service-bottom-cta-inner {
     padding: 24px 20px;
     border-radius: 18px;
-  }
-
-  .service-bottom-cta-inner h2 {
-    font-size: 1.6rem;
-    margin-bottom: 8px;
-  }
-
-  .service-bottom-cta-inner p {
-    font-size: 1rem;
-    margin-bottom: 16px;
   }
 }
 

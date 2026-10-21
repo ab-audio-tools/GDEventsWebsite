@@ -5,3 +5,11 @@
   min-height: 100vh;
   /* overflow-x: hidden; rimosso perché blocca position: sticky */
 }
+
+/* Offset globale per tutti gli anchor target — nav fissa (ticker + nav-bar) */
+#tecnica,
+#servizi,
+#showreel,
+#contatti {
+  scroll-margin-top: calc(var(--ticker-height, 36px) + var(--nav-height, 90px) + 16px);
+}

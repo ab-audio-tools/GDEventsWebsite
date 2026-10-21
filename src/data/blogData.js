@@ -112,16 +112,6 @@ export const defaultArticles = [
       <h2>Vuoi un preventivo personalizzato?</h2>
       <p>Contattaci per un sopralluogo tecnico gratuito. Analizziamo la tua location, capiamo gli obiettivi dell'evento e ti proponiamo la soluzione audio più adatta al tuo budget.</p>
       
-      <div class="blog-contact-form">
-        <h3>Richiedi un preventivo</h3>
-        <form class="contact-form-inline">
-          <input type="text" placeholder="Nome e Cognome" required />
-          <input type="email" placeholder="Email aziendale" required />
-          <input type="tel" placeholder="Telefono" required />
-          <textarea placeholder="Descrivi il tuo evento (location, numero partecipanti, data)" rows="4" required></textarea>
-          <button type="submit" class="cta-button">Richiedi sopralluogo gratuito</button>
-        </form>
-      </div>
     `,
     image: '/images/convention.webp',
   },
@@ -250,25 +240,6 @@ export const defaultArticles = [
       <h2>Trasforma il tuo edificio in un'icona</h2>
       <p>Contattaci per un sopralluogo tecnico e una proposta progettuale. Ti mostriamo come valorizzare la tua facciata con un investimento sostenibile e misurabile.</p>
       
-      <div class="blog-contact-form">
-        <h3>Richiedi un progetto illuminotecnico</h3>
-        <form class="contact-form-inline">
-          <input type="text" placeholder="Nome e Cognome" required />
-          <input type="email" placeholder="Email" required />
-          <input type="tel" placeholder="Telefono" required />
-          <select required>
-            <option value="">Tipo di edificio</option>
-            <option value="storico">Edificio storico/monumentale</option>
-            <option value="hotel">Hotel/Hospitality</option>
-            <option value="retail">Retail/Negozio</option>
-            <option value="corporate">Sede aziendale</option>
-            <option value="residenziale">Residenza privata</option>
-            <option value="altro">Altro</option>
-          </select>
-          <textarea placeholder="Descrivi il progetto e gli obiettivi" rows="4" required></textarea>
-          <button type="submit" class="cta-button">Richiedi sopralluogo + preventivo</button>
-        </form>
-      </div>
     `,
     image: '/images/illum_arch.webp',
   },
@@ -456,18 +427,6 @@ export const defaultArticles = [
       
       <p>Contattaci per un incontro di consulenza gratuito: analizziamo il tuo evento e ti proponiamo la soluzione tecnica più efficace.</p>
       
-      <div class="blog-contact-form">
-        <h3>Richiedi una consulenza per il tuo evento</h3>
-        <form class="contact-form-inline">
-          <input type="text" placeholder="Nome e Cognome" required />
-          <input type="email" placeholder="Email aziendale" required />
-          <input type="tel" placeholder="Telefono" required />
-          <input type="text" placeholder="Tipo di evento" required />
-          <input type="date" placeholder="Data evento (se già definita)" />
-          <textarea placeholder="Descrivi l'evento: numero partecipanti, location, durata, obiettivi" rows="4" required></textarea>
-          <button type="submit" class="cta-button">Richiedi consulenza gratuita</button>
-        </form>
-      </div>
     `,
     image: '/images/produzione_eventi.webp',
   },
@@ -495,66 +454,3 @@ export const getBlogArticles = () => {
   return defaultArticles;
 };
 
-/**
- * getBlogArticleBySlug
- * @param {string} slug - Slug dell'articolo
- * @returns {object|undefined} Articolo trovato o undefined
- */
-export const getBlogArticleBySlug = (slug) => {
-  const articles = getBlogArticles();
-  return articles.find((article) => article.slug === slug);
-};
-
-/**
- * saveBlogArticles — persiste l'array in localStorage
- * @param {object[]} articles - Array completo di articoli da salvare
- */
-export const saveBlogArticles = (articles) => {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(articles));
-};
-
-/**
- * addBlogArticle — aggiunge un articolo in cima all'array
- * @param {object} article - Dati articolo (senza id e date, generati qui)
- * @returns {object} Nuovo articolo con id e date assegnati
- */
-export const addBlogArticle = (article) => {
-  const articles = getBlogArticles();
-  const newArticle = {
-    ...article,
-    id: Date.now().toString(),
-    date: new Date().toISOString().split('T')[0],
-  };
-  articles.unshift(newArticle);
-  saveBlogArticles(articles);
-  return newArticle;
-};
-
-/**
- * updateBlogArticle — aggiorna un articolo esistente per id
- * @param {string} id - ID dell'articolo da aggiornare
- * @param {object} updatedArticle - Campi da aggiornare (merge parziale)
- * @returns {object|null} Articolo aggiornato o null se non trovato
- */
-export const updateBlogArticle = (id, updatedArticle) => {
-  const articles = getBlogArticles();
-  const index = articles.findIndex((a) => a.id === id);
-  if (index !== -1) {
-    articles[index] = { ...articles[index], ...updatedArticle };
-    saveBlogArticles(articles);
-    return articles[index];
-  }
-  return null;
-};
-
-/**
- * deleteBlogArticle — rimuove un articolo per id
- * @param {string} id - ID dell'articolo da eliminare
- */
-export const deleteBlogArticle = (id) => {
-  saveBlogArticles(getBlogArticles().filter((a) => a.id !== id));
-};
-
-// D2: authenticateAdmin, simpleHash, isAuthenticated, logout rimossi
-// Il pannello admin è stato rimosso — il codice di autenticazione non era raggiungibile in produzione
-// Le funzioni CRUD sopra (add/update/delete) sono mantenute per futuro pannello CMS

@@ -1,7 +1,7 @@
 .cursor {
   width: 20px;
   height: 20px;
-  border: 2px solid #00d4ff;
+  border: 2px solid #7546E8;
   border-radius: 50%;
   position: fixed;
   top: 0;
@@ -9,7 +9,7 @@
   pointer-events: none;
   z-index: 99999;
   mix-blend-mode: difference;
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  box-shadow: 0 0 20px rgba(117, 70, 232, 0.5);
   will-change: transform;
 }
 

@@ -3,6 +3,9 @@ import { useRouter } from 'next/router';
 import { motion, useReducedMotion } from 'framer-motion';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
+import Contact from './Contact';
+import Footer from './Footer';
+import ServicesSidebar from './ServicesSidebar';
 
 const ServicePage = ({ service, slug }) => {
   const router = useRouter();
@@ -32,6 +35,7 @@ const ServicePage = ({ service, slug }) => {
 
   return (
     <div id="service-page" className="service-page">
+      <ServicesSidebar currentSlug={slug} />
       {/* Hero */}
       <section className="service-hero">
         <div className="service-hero-inner">
@@ -58,9 +62,12 @@ const ServicePage = ({ service, slug }) => {
 
               <button
                 className="service-cta-button"
-                onClick={() => router.push('/#contact')}
+                onClick={() => {
+                  document.getElementById('contatti')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }}
               >
                 Parliamo del tuo progetto
+                <span className="cta-arr" aria-hidden="true">→</span>
               </button>
             </motion.div>
 
@@ -121,22 +128,8 @@ const ServicePage = ({ service, slug }) => {
         </div>
       </section>
 
-      {/* CTA finale */}
-      <section className="service-bottom-cta">
-        <div className="service-bottom-cta-inner">
-          <h2>Hai un progetto in mente?</h2>
-          <p>
-            Raccontaci cosa vuoi realizzare: ti proponiamo una soluzione tecnica
-            chiara, sostenibile e pronta per essere messa in scena.
-          </p>
-          <button
-            className="service-cta-button"
-            onClick={() => router.push('/#contact')}
-          >
-            Contattaci ora
-          </button>
-        </div>
-      </section>
+      <Contact />
+      <Footer />
     </div>
   );
 };
