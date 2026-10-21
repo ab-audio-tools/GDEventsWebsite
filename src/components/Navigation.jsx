@@ -72,6 +72,7 @@ const Navigation = () => {
     setIsOpen(false);
     const id = href.replace('#', '');
     if (id === 'top') {
+      if (router.pathname !== '/') { router.push('/'); return; }
       window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
       return;
     }

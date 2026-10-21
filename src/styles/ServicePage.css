@@ -1,5 +1,5 @@
 .service-page {
-  padding-top: 120px;
+  padding-top: calc(var(--ticker-height, 36px) + var(--nav-height, 90px) + 24px);
   background: var(--gde-void, #070810);
   color: #ffffff;
   min-height: 100vh;
@@ -332,10 +332,6 @@
 }
 
 @media (max-width: 768px) {
-  .service-page {
-    padding-top: 100px;
-  }
-
   .service-hero {
     padding: 20px 0 40px;
   }
