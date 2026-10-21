@@ -46,14 +46,14 @@ export const servicesData = [
         title: 'Service AVL completo per convention a Milano',
         text:
           `GD Events gestisce l'intero impianto tecnico per convention e congressi a Milano: sistemi audio line array, video wall ad alta definizione, illuminazione scenica programmabile e regia broadcast professionale. Dalla sala plenaria alle breakout room, un unico interlocutore tecnico per tutto l'evento.`,
-        image: '/images/convention.webp',
+        image: 'https://images.unsplash.com/photo-1778877036599-9a7aa57a160b?w=1600&q=80',
         imageAlign: 'right',
       },
       {
         title: 'Audio e microfonia per ogni dimensione di sala',
         text:
           `La copertura audio uniforme è il parametro critico di ogni convention. Con sistemi line array e delay tower calibrati sulla geometria della sala, garantiamo chiarezza del parlato a ogni posto. Microfonia wireless professionale, tra cui sistemi Shure e Sennheiser, per relatori, tavole rotonde e sessioni Q&A fino a 12 canali simultanei.`,
-        image: 'https://images.unsplash.com/photo-1785807047351-0275a3d23f09?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1764874299006-bf4266427ec9?w=1600&q=80',
         imageAlign: 'left',
       },
       {
@@ -67,7 +67,7 @@ export const servicesData = [
         title: 'Scenografia luminosa per ogni format',
         text:
           `GD Events programma scenografie luminose per ogni fase della convention: apertura, panel, pausa, cerimonia di chiusura. Fixture professionali, tra cui ETC e ARRI, per la key light sui relatori; proiettori di grande formato per i contenuti video. Dal palco istituzionale alla convention creativa con video mapping integrato.`,
-        image: 'https://images.unsplash.com/photo-1767969456717-5d0cdf1f1c18?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1627931539006-d5c4677e05ea?w=1600&q=80',
         imageAlign: 'left',
       },
     ],
@@ -93,7 +93,7 @@ export const servicesData = [
         title: 'Allestimento tecnico AVL per stand fieristici',
         text:
           `GD Events progetta e installa impianti audio, video e luci per stand fieristici a Milano — Fiera Milano Rho, Fiera Milano City, Superstudio e altri spazi espositivi. Illuminazione scenografica con fixture professionali, display LED e gestione multimediale centralizzata. Sopralluogo tecnico incluso nel servizio.`,
-        image: '/images/stand_fiera.webp',
+        image: 'https://images.unsplash.com/photo-1762028892701-692dc360db08?w=1600&q=80',
         imageAlign: 'left',
       },
       {
@@ -107,7 +107,7 @@ export const servicesData = [
         title: 'Sistemi video e multimediale integrati',
         text:
           `GD Events integra sistemi video e multimediale per stand fieristici: video wall LED ad alta definizione per contenuti dinamici, monitor per presentazioni interattive, diffusione audio con sistemi a bassa dispersione. Controllo centralizzato aggiornabile in autonomia durante la fiera.`,
-        image: 'https://images.unsplash.com/photo-1766796869543-d0438b47a67d?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1788106324679-68fdeec8f471?w=1600&q=80',
         imageAlign: 'left',
       },
     ],
@@ -134,7 +134,7 @@ export const servicesData = [
         title: 'Service audio e luci per concerti live a Milano',
         text:
           `GD Events fornisce il service tecnico completo per concerti live a Milano e in Lombardia: line array dimensionato sulla venue, console digitale in FOH e monitor, teste mobili e wash professionali, console DMX per il disegno luci. Dall'indie club ai concerti open air da diverse migliaia di persone.`,
-        image: '/images/concert.webp',
+        image: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -148,7 +148,7 @@ export const servicesData = [
         title: 'Luci e video per il live show',
         text:
           `GD Events progetta il sistema luci e video per live show: teste mobili professionali, tra cui modelli Robe e Clay Paky, PAR LED per il wash, strobo e effetti per i momenti ad alto impatto. Video mapping su scenografie custom, LED wall dietro palco, ripresa multi-camera per l'IMAG.`,
-        image: 'https://images.unsplash.com/photo-1786237948716-a57d5bcd92cc?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1767969456717-5d0cdf1f1c18?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -181,14 +181,14 @@ export const servicesData = [
         title: 'Illuminazione architetturale per edifici e spazi',
         text:
           `GD Events progetta e installa sistemi di illuminazione architetturale per facciate, monumenti, spazi pubblici e interni commerciali a Milano e in Lombardia. Fixture professionali, tra cui ETC e ARRI, per installazioni permanenti; sistemi LED RGB dinamici per effetti cromatici programmabili. Interventi da poche decine di metri quadri fino a edifici interi.`,
-        image: '/images/illum_arch.webp',
+        image: 'https://images.unsplash.com/photo-1762711062851-817fcec56646?w=1600&q=80',
         imageAlign: 'left',
       },
       {
         title: 'Progettazione illuminotecnica',
         text:
           `Un progetto architetturale inizia dall'analisi delle superfici: materiale, colore, orientamento e distanza dal proiettore. Elaboriamo rendering illuminotecnici in 3D prima di ogni installazione, calcoliamo illuminamento in lux e uniformità e ottimizziamo il consumo energetico. Documentazione tecnica completa fornita a fine lavori.`,
-        image: 'https://images.unsplash.com/photo-1762420874049-114250e88a0d?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1776186633895-8c6895e7915d?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -222,7 +222,7 @@ export const servicesData = [
         title: 'Impianti audio video fissi per spazi permanenti',
         text:
           `GD Events progetta e installa impianti audio, video e luci permanenti per auditorium, sale conferenze, spazi polifunzionali e luoghi di culto a Milano e in Lombardia. Sistemi line array, colonna o diffusori a soffitto, processori DSP, controllo remoto da tablet o pannello a muro. Garanzia e manutenzione incluse post-installazione.`,
-        image: '/images/fixed.webp',
+        image: 'https://images.unsplash.com/photo-1763420953483-86239ad9c206?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -288,7 +288,7 @@ export const servicesData = [
         title: 'Service tecnico AVL per eventi corporate',
         text:
           `GD Events gestisce audio, video e luci per eventi aziendali a Milano: lanci di prodotto, team building, cene di gala, presentazioni e opening. Sistema audio professionale, video proiezione o LED wall, regia audio digitale e illuminazione scenica programmabile. Dal briefing al breakdown, un solo referente.`,
-        image: 'https://images.unsplash.com/photo-1762765684810-b734486c5eda?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1778876091112-f7e985acdb01?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -302,7 +302,7 @@ export const servicesData = [
         title: 'Coordinamento tecnico end-to-end',
         text:
           `Un unico referente tecnico GD Events coordina tutte le forniture: audio, luci, video e streaming. Nessuna frammentazione tra fornitori, nessun rimbalzo sugli imprevisti. Sopralluogo tecnico incluso, rider disponibile per agenzie e venue, assistenza on-site dall'allestimento al breakdown.`,
-        image: 'https://images.unsplash.com/photo-1773829020694-413e879d2957?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1766019463451-04e0b1269f37?w=1600&q=80',
         imageAlign: 'right',
       },
     ],
@@ -403,14 +403,14 @@ export const servicesData = [
         title: 'Illuminazione che racconta la serata',
         text:
           `La luce di un matrimonio cambia con il ritmo della sera: calda e soffusa durante la cena, dinamica e cromatica per il ballo. Scene memorizzate e richiamate al momento giusto — uplighting perimetrale, wash colore sulle pareti, effetti sul dancefloor. Ogni ambiente è progettato nel dettaglio prima del giorno.`,
-        image: '/images/wedding-detail.jpg',
+        image: 'https://images.unsplash.com/photo-1769230387364-8b0c2b63e18b?w=1600&q=80',
         imageAlign: 'right',
       },
       {
         title: 'Audio per ogni momento',
         text:
           `GD Events gestisce l'audio per ogni momento del matrimonio: microfonia wireless a doppio canale per gli speech, diffusione audio distribuita per la cerimonia, sistema DJ per il ricevimento calibrato sulla venue. Nessun feedback, nessuna sorpresa tecnica.`,
-        image: '/images/wedding-dusk.jpg',
+        image: 'https://images.unsplash.com/photo-1685442067843-9300ce3eed10?w=1600&q=80',
         imageAlign: 'left',
       },
     ],
