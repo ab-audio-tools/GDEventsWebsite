@@ -57,17 +57,16 @@ export default function HomePage() {
           content="Service AVL professionale a Milano per convention, concerti, stand fieristici e illuminazione architetturale. Team tecnico esperto. Richiedi preventivo."
         />
         <meta property="og:url" content="https://www.gd-events.it/" />
-        {/* E3: immagine hero per anteprima social invece del solo logo */}
-        <meta property="og:image" content="https://www.gd-events.it/images/illum_arch.webp" />
-        <meta property="og:image:width" content="800" />
-        <meta property="og:image:height" content="600" />
+        <meta property="og:image" content="https://www.gd-events.it/images/og-homepage.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Service AVL Milano | Audio Video Luci — GD Events" />
         <meta
           name="twitter:description"
           content="Service AVL professionale a Milano per convention, concerti, stand fieristici e illuminazione architetturale. Team tecnico esperto. Richiedi preventivo."
         />
-        <meta name="twitter:image" content="https://www.gd-events.it/images/illum_arch.webp" />
+        <meta name="twitter:image" content="https://www.gd-events.it/images/og-homepage.webp" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(getOrganizationSchema()) }}

@@ -17,10 +17,14 @@ import BlogPost from '../../components/BlogPost';
 import { generatePageMeta, DEFAULT_SEO } from '../../utils/seoHelpers';
 
 export default function BlogPostPage({ article }) {
+  const absoluteImage = article.image
+    ? `${DEFAULT_SEO.siteUrl}${article.image.startsWith('/') ? '' : '/'}${article.image}`
+    : DEFAULT_SEO.ogImage;
   const meta = generatePageMeta({
     title: article.title,
     description: article.excerpt,
     path: `/blog/${article.slug}`,
+    ogImage: absoluteImage,
   });
 
   const articleSchema = {
@@ -65,6 +69,7 @@ export default function BlogPostPage({ article }) {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={meta.title} />
         <meta name="twitter:description" content={meta.description} />
+        <meta name="twitter:image" content={meta.twitterImage} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}

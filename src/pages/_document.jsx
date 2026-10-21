@@ -8,7 +8,7 @@ export default function Document() {
         <link
           rel="preload"
           as="image"
-          href="/images/illum_arch.webp"
+          href="/images/concert.webp"
           type="image/webp"
         />
         <meta name="theme-color" content="#7546E8" />
