@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+﻿import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
@@ -6,14 +6,14 @@ import { DURATION, EASE } from '../lib/motion';
 const CLIP_DURATION = 5400;
 
 const clips = [
-  { img: getAssetPath('/images/convention-studio.jpg'),          cat: 'Convention',       loc: 'Regia · Streaming' },
+  { img: getAssetPath('/images/convention-studio.webp'),          cat: 'Convention',       loc: 'Regia · Streaming' },
   { img: getAssetPath('/images/concert.webp'),                   cat: 'Concerti',         loc: 'Live · Milano' },
-  { img: getAssetPath('/images/eventi-aziendali-audience.jpg'), cat: 'Corporate',        loc: 'Eventi aziendali' },
-  { img: getAssetPath('/images/teatro-palco.jpg'),               cat: 'Teatro',           loc: 'Spettacolo dal vivo' },
+  { img: getAssetPath('/images/eventi-aziendali-audience.webp'), cat: 'Corporate',        loc: 'Eventi aziendali' },
+  { img: getAssetPath('/images/teatro-palco.webp'),               cat: 'Teatro',           loc: 'Spettacolo dal vivo' },
   { img: getAssetPath('/images/illum_arch.webp'),                cat: 'Architetturale',   loc: 'Illuminazione' },
-  { img: getAssetPath('/images/produzione-regia.jpg'),           cat: 'Produzione',       loc: 'Regia tecnica' },
+  { img: getAssetPath('/images/produzione-regia.webp'),           cat: 'Produzione',       loc: 'Regia tecnica' },
   { img: getAssetPath('/images/stand_fiera.webp'),               cat: 'Fiere',            loc: 'Stand fieristici' },
-  { img: getAssetPath('/images/wedding-night.jpg'),              cat: 'Matrimoni · Feste', loc: 'Eventi privati' },
+  { img: getAssetPath('/images/wedding-night.webp'),              cat: 'Matrimoni · Feste', loc: 'Eventi privati' },
 ];
 
 const pad = (n) => (n < 10 ? '0' : '') + n;
@@ -69,7 +69,7 @@ const Showreel = () => {
     <section className="showreel" id="showreel">
       <img
         className="showreel__bg"
-        src={getAssetPath('/images/concerti-led-wall.jpg')}
+        src={getAssetPath('/images/concerti-led-wall.webp')}
         alt="Regia tecnica GD Events"
         aria-hidden="true"
       />

@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
@@ -8,14 +8,14 @@ import { DURATION, EASE } from '../lib/motion';
 const MotionLink = motion(Link);
 
 const svcItems = [
-  { img: getAssetPath('/images/convention-studio.jpg'),            cat: 'Regia · Streaming',    title: 'Convention',         slug: 'convention' },
+  { img: getAssetPath('/images/convention-studio.webp'),            cat: 'Regia · Streaming',    title: 'Convention',         slug: 'convention' },
   { img: getAssetPath('/images/concert.webp'),                     cat: 'Audio · Luci · Video', title: 'Concerti',           slug: 'concerti' },
   { img: getAssetPath('/images/illum_arch.webp'),                  cat: 'Illuminazione',        title: 'Architetturale',     slug: 'illuminazione-architetturale' },
   { img: getAssetPath('/images/stand_fiera.webp'),                 cat: 'Fiere · Retail',       title: 'Stand fieristici',   slug: 'stand-fieristici' },
-  { img: getAssetPath('/images/produzione-regia.jpg'),             cat: 'Regia tecnica',        title: 'Produzione',         slug: 'produzione-eventi' },
-  { img: getAssetPath('/images/eventi-aziendali-audience.jpg'),   cat: 'Corporate',            title: 'Eventi aziendali',   slug: 'eventi-aziendali' },
-  { img: getAssetPath('/images/teatro-palco.jpg'),                 cat: 'Spettacolo dal vivo',  title: 'Teatro',             slug: 'teatro' },
-  { img: getAssetPath('/images/wedding-night.jpg'),                cat: 'Matrimoni · Feste',    title: 'Eventi privati',     slug: 'eventi-privati' },
+  { img: getAssetPath('/images/produzione-regia.webp'),             cat: 'Regia tecnica',        title: 'Produzione',         slug: 'produzione-eventi' },
+  { img: getAssetPath('/images/eventi-aziendali-audience.webp'),   cat: 'Corporate',            title: 'Eventi aziendali',   slug: 'eventi-aziendali' },
+  { img: getAssetPath('/images/teatro-palco.webp'),                 cat: 'Spettacolo dal vivo',  title: 'Teatro',             slug: 'teatro' },
+  { img: getAssetPath('/images/wedding-night.webp'),                cat: 'Matrimoni · Feste',    title: 'Eventi privati',     slug: 'eventi-privati' },
 ];
 
 const ServicesGallery = () => {

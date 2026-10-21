@@ -61,7 +61,7 @@ export default function BlogPostPage({ article }) {
         <meta property="og:title" content={meta.title} />
         <meta property="og:description" content={meta.description} />
         <meta property="og:url" content={meta.canonical} />
-        <meta property="og:image" content="https://www.gd-events.it/gde.png" />
+        <meta property="og:image" content={meta.ogImage} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={meta.title} />
         <meta name="twitter:description" content={meta.description} />
