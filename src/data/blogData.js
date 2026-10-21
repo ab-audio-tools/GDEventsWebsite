@@ -113,7 +113,7 @@ export const defaultArticles = [
       <p>Contattaci per un sopralluogo tecnico gratuito. Analizziamo la tua location, capiamo gli obiettivi dell'evento e ti proponiamo la soluzione audio più adatta al tuo budget.</p>
       
     `,
-    image: '/images/convention.webp',
+    image: '/images/blog-audio-mixer.webp',
   },
   {
     id: '2',
@@ -241,7 +241,7 @@ export const defaultArticles = [
       <p>Contattaci per un sopralluogo tecnico e una proposta progettuale. Ti mostriamo come valorizzare la tua facciata con un investimento sostenibile e misurabile.</p>
       
     `,
-    image: '/images/illum_arch.webp',
+    image: '/images/blog-luci-architetturali.webp',
   },
   {
     id: '3',
@@ -428,7 +428,7 @@ export const defaultArticles = [
       <p>Contattaci per un incontro di consulenza gratuito: analizziamo il tuo evento e ti proponiamo la soluzione tecnica più efficace.</p>
       
     `,
-    image: '/images/produzione_eventi.webp',
+    image: '/images/blog-regia-evento.webp',
   },
 ];
 
