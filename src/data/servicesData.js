@@ -53,7 +53,7 @@ export const servicesData = [
         title: 'Audio e microfonia per ogni dimensione di sala',
         text:
           `La copertura audio uniforme è il parametro critico di ogni convention. Con sistemi line array e delay tower calibrati sulla geometria della sala, garantiamo chiarezza del parlato a ogni posto. Microfonia wireless professionale, tra cui sistemi Shure e Sennheiser, per relatori, tavole rotonde e sessioni Q&A fino a 12 canali simultanei.`,
-        image: 'https://images.unsplash.com/photo-1764874299006-bf4266427ec9?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1551712744-1963ba88d303?w=1600&q=80',
         imageAlign: 'left',
       },
       {
@@ -288,7 +288,7 @@ export const servicesData = [
         title: 'Service tecnico AVL per eventi corporate',
         text:
           `GD Events gestisce audio, video e luci per eventi aziendali a Milano: lanci di prodotto, team building, cene di gala, presentazioni e opening. Sistema audio professionale, video proiezione o LED wall, regia audio digitale e illuminazione scenica programmabile. Dal briefing al breakdown, un solo referente.`,
-        image: 'https://images.unsplash.com/photo-1778876091112-f7e985acdb01?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1534840641466-b1cdb8fb155e?w=1600&q=80',
         imageAlign: 'right',
       },
       {
@@ -410,7 +410,7 @@ export const servicesData = [
         title: 'Audio per ogni momento',
         text:
           `GD Events gestisce l'audio per ogni momento del matrimonio: microfonia wireless a doppio canale per gli speech, diffusione audio distribuita per la cerimonia, sistema DJ per il ricevimento calibrato sulla venue. Nessun feedback, nessuna sorpresa tecnica.`,
-        image: 'https://images.unsplash.com/photo-1685442067843-9300ce3eed10?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1571266028243-d220c6a7edbf?w=1600&q=80',
         imageAlign: 'left',
       },
     ],
