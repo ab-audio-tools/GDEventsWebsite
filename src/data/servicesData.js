@@ -46,7 +46,7 @@ export const servicesData = [
         title: 'Service AVL completo per convention a Milano',
         text:
           `GD Events gestisce l'intero impianto tecnico per convention e congressi a Milano: sistemi audio line array, video wall ad alta definizione, illuminazione scenica programmabile e regia broadcast professionale. Dalla sala plenaria alle breakout room, un unico interlocutore tecnico per tutto l'evento.`,
-        image: 'https://images.unsplash.com/photo-1778877036599-9a7aa57a160b?w=1600&q=80',
+        image: 'https://images.unsplash.com/photo-1783979384797-7a5d2ad23fc8?w=1600&q=80',
         imageAlign: 'right',
       },
       {
