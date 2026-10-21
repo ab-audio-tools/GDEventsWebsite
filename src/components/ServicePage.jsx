@@ -63,7 +63,7 @@ const ServicePage = ({ service, slug }) => {
               <button
                 className="service-cta-button"
                 onClick={() => {
-                  document.getElementById('contatti')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  document.getElementById('contact-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }}
               >
                 Parliamo del tuo progetto

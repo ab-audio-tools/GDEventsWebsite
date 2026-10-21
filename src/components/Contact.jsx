@@ -13,7 +13,7 @@ import { DURATION, EASE } from '../lib/motion';
 const contactLines = [
   { k: 'Telefono', v: '+39 02 49452872', href: 'tel:+390249452872' },
   { k: 'Email',    v: 'info@gd-events.it', href: 'mailto:info@gd-events.it' },
-  { k: 'Sede',     v: 'Settimo Milanese, Milano (MI)', href: null },
+  { k: 'Sede',     v: 'Via Galvani 36, Settimo Milanese (MI)', href: 'https://maps.google.com/?q=Via+Galvani+36,+Settimo+Milanese,+MI' },
   { k: 'Area',     v: 'Lombardia · Nord Italia · CH · FR', href: null },
 ];
 
@@ -126,6 +126,7 @@ const Contact = () => {
 
           {/* Right — form */}
           <form
+            id="contact-form"
             className="contact__form"
             ref={formRef}
             onSubmit={handleSubmit}

@@ -8,14 +8,14 @@ import { DURATION, EASE } from '../lib/motion';
 const MotionLink = motion(Link);
 
 const svcItems = [
-  { img: getAssetPath('/convention.webp'),              cat: 'Regia · Streaming',      title: 'Convention',              slug: 'convention' },
-  { img: getAssetPath('/concert.webp'),                 cat: 'Audio · Luci · Video',   title: 'Concerti',                slug: 'concerti' },
-  { img: getAssetPath('/illum_arch.webp'),              cat: 'Illuminazione',          title: 'Architetturale',          slug: 'illuminazione-architetturale' },
-  { img: getAssetPath('/stand_fiera.webp'),             cat: 'Fiere · Retail',         title: 'Stand fieristici',        slug: 'stand-fieristici' },
-  { img: getAssetPath('/produzione_eventi.webp'),       cat: 'Regia tecnica',          title: 'Produzione',              slug: 'produzione-eventi' },
-  { img: getAssetPath('/images/about.jpg'),             cat: 'Corporate',              title: 'Eventi aziendali',        slug: 'eventi-aziendali' },
-  { img: getAssetPath('/images/portfolio-first.jpg'),  cat: 'Spettacolo dal vivo',    title: 'Teatro',                  slug: 'teatro' },
-  { img: getAssetPath('/images/portfolio-second.jpg'), cat: 'Matrimoni · Feste',      title: 'Eventi privati',          slug: 'eventi-privati' },
+  { img: 'https://images.unsplash.com/photo-1783979384797-7a5d2ad23fc8?w=1600&q=80', cat: 'Regia · Streaming',   title: 'Convention',     slug: 'convention' },
+  { img: getAssetPath('/images/concert.webp'),                                         cat: 'Audio · Luci · Video', title: 'Concerti',       slug: 'concerti' },
+  { img: getAssetPath('/images/illum_arch.webp'),                                      cat: 'Illuminazione',        title: 'Architetturale', slug: 'illuminazione-architetturale' },
+  { img: getAssetPath('/images/stand_fiera.webp'),                                     cat: 'Fiere · Retail',       title: 'Stand fieristici', slug: 'stand-fieristici' },
+  { img: getAssetPath('/images/produzione_eventi.webp'),                               cat: 'Regia tecnica',        title: 'Produzione',     slug: 'produzione-eventi' },
+  { img: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=80', cat: 'Corporate',            title: 'Eventi aziendali', slug: 'eventi-aziendali' },
+  { img: 'https://images.unsplash.com/photo-1558970439-add78fc68990?q=80&w=1600',    cat: 'Spettacolo dal vivo',  title: 'Teatro',         slug: 'teatro' },
+  { img: getAssetPath('/images/wedding-night.jpg'),                                    cat: 'Matrimoni · Feste',    title: 'Eventi privati', slug: 'eventi-privati' },
 ];
 
 const ServicesGallery = () => {

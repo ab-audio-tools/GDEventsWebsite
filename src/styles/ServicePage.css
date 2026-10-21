@@ -348,6 +348,18 @@
     min-height: 200px;
   }
 
+  .service-hero-text h1 {
+    font-size: clamp(2.8rem, 9vw, 5.5rem);
+  }
+
+  .service-hero-lead {
+    font-size: 0.9375rem;
+  }
+
+  .service-hero-overview {
+    font-size: 0.875rem;
+  }
+
   .service-sections {
     padding: 10px 0 50px;
   }
@@ -356,6 +368,14 @@
     grid-template-columns: 1fr;
     gap: 30px;
     padding: 30px 0;
+  }
+
+  .service-section-text h2 {
+    font-size: clamp(2rem, 7vw, 2.25rem);
+  }
+
+  .service-section-text p {
+    font-size: 0.9375rem;
   }
 
   .service-section-right {

@@ -10,6 +10,7 @@
 #tecnica,
 #servizi,
 #showreel,
-#contatti {
+#contatti,
+#contact-form {
   scroll-margin-top: calc(var(--ticker-height, 36px) + var(--nav-height, 90px) + 16px);
 }

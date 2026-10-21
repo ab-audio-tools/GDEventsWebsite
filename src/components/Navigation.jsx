@@ -70,15 +70,17 @@ const Navigation = () => {
   const scrollTo = useCallback((href, e) => {
     if (e) e.preventDefault();
     setIsOpen(false);
-    if (router.pathname !== '/') { router.push('/' + href); return; }
     const id = href.replace('#', '');
     if (id === 'top') {
       window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
       return;
     }
     const el = document.getElementById(id);
-    if (!el) return;
-    el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+    if (el) {
+      el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+      return;
+    }
+    if (router.pathname !== '/') { router.push('/' + href); }
   }, [router, prefersReducedMotion]);
 
   const navLinks = [
@@ -135,7 +137,7 @@ const Navigation = () => {
 
           <div className="nav__right">
             <a href="tel:+390249452872" className="nav__phone">+39 02 49452872</a>
-            <a className="nav__cta" href="#contatti" onClick={(e) => scrollTo('#contatti', e)}>
+            <a className="nav__cta" href="#contact-form" onClick={(e) => scrollTo('#contact-form', e)}>
               Preventivo <span className="nav__arr">→</span>
             </a>
             <button
@@ -189,7 +191,11 @@ const Navigation = () => {
                 ))}
               </nav>
               <div className="navx__foot">
-                <span className="navx__ph">+39 02 49452872 · info@gd-events.it</span>
+                <span className="navx__ph">
+                  <a href="tel:+390249452872">+39 02 49452872</a>
+                  {' · '}
+                  <a href="mailto:info@gd-events.it">info@gd-events.it</a>
+                </span>
                 <span className="navx__soc">
                   <a href="https://www.instagram.com/gdevents.it" target="_blank" rel="noopener noreferrer">Instagram</a>
                   <a href="https://www.linkedin.com/company/gd-events" target="_blank" rel="noopener noreferrer">LinkedIn</a>
