@@ -87,7 +87,6 @@ const Navigation = () => {
   const navLinks = [
     { href: '#tecnica',  label: 'Tecnica' },
     { href: '#servizi',  label: 'Servizi' },
-    { href: '#showreel', label: 'Showreel' },
     { href: '#blog',     label: 'Blog' },
     { href: '#contatti', label: 'Contatti' },
   ];
@@ -95,9 +94,8 @@ const Navigation = () => {
   const navxLinks = [
     { href: '#tecnica',  num: '01', label: 'Tecnica' },
     { href: '#servizi',  num: '02', label: 'Servizi' },
-    { href: '#showreel', num: '03', label: 'Showreel' },
-    { href: '#blog',     num: '04', label: 'Blog' },
-    { href: '#contatti', num: '05', label: 'Contatti' },
+    { href: '#blog',     num: '03', label: 'Blog' },
+    { href: '#contatti', num: '04', label: 'Contatti' },
   ];
 
   return (

@@ -7,12 +7,12 @@ const CLIP_DURATION = 5400;
 
 const clips = [
   { img: getAssetPath('/images/convention-studio.webp'),          cat: 'Convention',       loc: 'Regia · Streaming' },
-  { img: getAssetPath('/images/concert.webp'),                   cat: 'Concerti',         loc: 'Live · Milano' },
+  { img: getAssetPath('/images/concerti-open-air.webp'),          cat: 'Concerti',         loc: 'Live · Milano' },
   { img: getAssetPath('/images/eventi-aziendali-audience.webp'), cat: 'Corporate',        loc: 'Eventi aziendali' },
   { img: getAssetPath('/images/teatro-palco.webp'),               cat: 'Teatro',           loc: 'Spettacolo dal vivo' },
-  { img: getAssetPath('/images/illum_arch.webp'),                cat: 'Architetturale',   loc: 'Illuminazione' },
+  { img: getAssetPath('/images/illuminazione-architettura.webp'), cat: 'Architetturale',   loc: 'Illuminazione' },
   { img: getAssetPath('/images/produzione-regia.webp'),           cat: 'Produzione',       loc: 'Regia tecnica' },
-  { img: getAssetPath('/images/stand_fiera.webp'),               cat: 'Fiere',            loc: 'Stand fieristici' },
+  { img: getAssetPath('/images/stand-fiera-avl.webp'),            cat: 'Fiere',            loc: 'Stand fieristici' },
   { img: getAssetPath('/images/wedding-night.webp'),              cat: 'Matrimoni · Feste', loc: 'Eventi privati' },
 ];
 

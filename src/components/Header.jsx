@@ -45,11 +45,6 @@ const Header = () => {
     window.scrollTo({ top: y, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   };
 
-  const openShowreel = (e) => {
-    e.preventDefault();
-    scrollTo('showreel', null);
-  };
-
   return (
     <section id="top">
       <div
@@ -95,11 +90,10 @@ const Header = () => {
             </a>
             <a
               className="hero-cta-ghost"
-              href="#showreel"
-              onClick={openShowreel}
+              href="#servizi"
+              onClick={(e) => scrollTo('servizi', e)}
             >
-              <span className="cta-play">▶</span>
-              Guarda lo showreel
+              Scopri i servizi
             </a>
           </motion.div>
         </div>

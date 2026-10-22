@@ -5,10 +5,69 @@
  */
 import React, { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/router';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import emailjs from '@emailjs/browser';
 import { DURATION, EASE } from '../lib/motion';
+
+const SERVICE_OPTIONS = [
+  'Convention', 'Stand fieristici', 'Concerti', 'Illuminazione architetturale',
+  'Installazioni fisse', 'Produzione eventi', 'Eventi aziendali', 'Teatro',
+  'Vetrine', 'Eventi privati', 'Altro...',
+];
+
+function CustomSelect({ name, value, onChange, placeholder }) {
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef(null);
+
+  useEffect(() => {
+    const close = (e) => { if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false); };
+    document.addEventListener('mousedown', close);
+    return () => document.removeEventListener('mousedown', close);
+  }, []);
+
+  const pick = (val) => { onChange({ target: { name, value: val } }); setOpen(false); };
+
+  return (
+    <div className="csel" ref={wrapRef}>
+      <button
+        type="button"
+        className={`csel__trigger${!value ? ' csel__trigger--empty' : ''}`}
+        onClick={() => setOpen((o) => !o)}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+      >
+        <span>{value || placeholder}</span>
+        <span className={`csel__chevron${open ? ' csel__chevron--open' : ''}`} aria-hidden="true">▾</span>
+      </button>
+      <AnimatePresence>
+        {open && (
+          <motion.ul
+            className="csel__list"
+            role="listbox"
+            initial={{ opacity: 0, y: -6, scaleY: 0.96 }}
+            animate={{ opacity: 1, y: 0, scaleY: 1 }}
+            exit={{ opacity: 0, y: -6, scaleY: 0.96 }}
+            transition={{ duration: 0.16, ease: [0, 0, 0.2, 1] }}
+            style={{ transformOrigin: 'top' }}
+          >
+            {SERVICE_OPTIONS.map((opt) => (
+              <li
+                key={opt}
+                role="option"
+                aria-selected={value === opt}
+                className={`csel__opt${value === opt ? ' csel__opt--active' : ''}`}
+                onClick={() => pick(opt)}
+              >
+                {opt}
+              </li>
+            ))}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
 
 const contactLines = [
   { k: 'Telefono', v: '+39 02 49452872', href: 'tel:+390249452872' },
@@ -95,6 +154,14 @@ const Contact = () => {
 
   return (
     <section id="contatti" className="section contact" ref={ref}>
+      <div className="contact__band">
+        <div className="shell">
+          <p className="contact__band-text">
+            Hai un evento in programma?{' '}
+            <em>Scrivici</em> — risposta entro 24h.
+          </p>
+        </div>
+      </div>
       <div className="shell">
         <div className="contact__grid">
 
@@ -112,25 +179,36 @@ const Contact = () => {
             </p>
 
             <div className="contact__lines">
-              {contactLines.map(({ k, v, href }) => (
-                <div key={k} className="cline">
-                  <span className="cline__k">{k}</span>
-                  {href
-                    ? <a className="cline__v" href={href}>{v}</a>
-                    : <span className="cline__v">{v}</span>
-                  }
-                </div>
-              ))}
+              {contactLines.map(({ k, v, href }) =>
+                href ? (
+                  <a
+                    key={k}
+                    className="cline cline--link"
+                    href={href}
+                    target={/^https?:\/\//.test(href) ? '_blank' : undefined}
+                    rel={/^https?:\/\//.test(href) ? 'noopener noreferrer' : undefined}
+                  >
+                    <span className="cline__k">{k}</span>
+                    <span className="cline__v">{v}</span>
+                    <span className="cline__arr" aria-hidden="true">→</span>
+                  </a>
+                ) : (
+                  <div key={k} className="cline">
+                    <span className="cline__k">{k}</span>
+                    <span className="cline__v">{v}</span>
+                  </div>
+                )
+              )}
             </div>
           </div>
 
-          {/* Right — form */}
+          {/* Right — form card */}
+          <div className="contact__card" style={reveal(0.1)}>
           <form
             id="contact-form"
             className="contact__form"
             ref={formRef}
             onSubmit={handleSubmit}
-            style={reveal(0.1)}
           >
             {submitStatus === 'error' && (
               <motion.div className="form-message error" role="alert" aria-live="polite" initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }}>
@@ -175,13 +253,11 @@ const Contact = () => {
               <label htmlFor="ct-service">
                 <span className="fnum">03</span>Tipo di evento
               </label>
-              <input
-                id="ct-service"
+              <CustomSelect
                 name="service"
-                type="text"
-                placeholder="Convention · 400 persone · Milano"
                 value={formData.service}
                 onChange={handleChange}
+                placeholder="Seleziona un tipo…"
               />
             </div>
 
@@ -214,6 +290,7 @@ const Contact = () => {
               </span>
             </div>
           </form>
+          </div>
 
         </div>
       </div>
