@@ -36,7 +36,7 @@ const Footer = () => (
           <div className="fcol">
             <h5>Social</h5>
             <a href="/#contatti">Contatti</a>
-            <a href="https://www.instagram.com/gdevents.it" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.instagram.com/gd__events" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://www.linkedin.com/company/gd-events" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.facebook.com/gdevents.it" target="_blank" rel="noopener noreferrer">Facebook</a>
           </div>

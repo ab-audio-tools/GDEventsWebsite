@@ -18,7 +18,7 @@ const Navigation = () => {
       setIsScrolled(true);
       return;
     }
-    const threshold = window.innerHeight * 0.6;
+    const threshold = 80;
     setIsScrolled(window.scrollY > threshold);
     let ticking = false;
     const onScroll = () => {
@@ -196,7 +196,7 @@ const Navigation = () => {
                   <a href="mailto:info@gd-events.it">info@gd-events.it</a>
                 </span>
                 <span className="navx__soc">
-                  <a href="https://www.instagram.com/gdevents.it" target="_blank" rel="noopener noreferrer">Instagram</a>
+                  <a href="https://www.instagram.com/gd__events" target="_blank" rel="noopener noreferrer">Instagram</a>
                   <a href="https://www.linkedin.com/company/gd-events" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </span>
               </div>

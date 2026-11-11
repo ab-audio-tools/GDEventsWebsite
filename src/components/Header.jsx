@@ -71,7 +71,7 @@ const Header = () => {
           </motion.p>
 
           <motion.h2 className="hero-headline" variants={itemVariants}>
-            La tua{' '}<em>visione</em>,{' '}<span style={{whiteSpace:'nowrap'}}>eventi indimenticabili.</span>
+            La tua{' '}<em>visione</em>,{' '}eventi indimenticabili.
           </motion.h2>
 
           <motion.p className="hero-sub" variants={itemVariants}>

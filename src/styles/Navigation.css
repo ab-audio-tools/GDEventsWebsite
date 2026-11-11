@@ -47,8 +47,9 @@
   background: transparent;
   border-bottom: 1px solid transparent;
   transition:
-    background-color var(--dur-normal, 0.4s) var(--ease-soft),
-    border-color     var(--dur-normal, 0.4s) var(--ease-soft);
+    background-color 0.35s cubic-bezier(0.4, 0, 1, 1),
+    border-color     0.35s cubic-bezier(0.4, 0, 1, 1),
+    backdrop-filter  0.35s cubic-bezier(0.4, 0, 1, 1);
 }
 
 .nav.scrolled {
