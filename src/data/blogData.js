@@ -396,30 +396,12 @@ export const defaultArticles = [
         <li>Documentazione fotografica/video per archivio cliente</li>
       </ul>
 
-      <h2>Quanto costa una regia tecnica unificata?</h2>
-      <p>Il costo di un referente tecnico varia in base a:</p>
-      <ul>
-        <li><strong>Complessità dell'evento:</strong> un meeting da 50 persone richiede meno coordinamento di una convention da 1000</li>
-        <li><strong>Durata:</strong> eventi di più giorni necessitano di presenza continuativa</li>
-        <li><strong>Numero di fornitori coinvolti:</strong> più fornitori = più coordinamento</li>
-      </ul>
-      
-      <p><strong>Range indicativi:</strong></p>
-      <ul>
-        <li>Piccolo evento (50-100 persone): 500-1.000€</li>
-        <li>Evento medio (100-300 persone): 1.500-3.000€</li>
-        <li>Grande evento (300+ persone): 3.000-8.000€</li>
-      </ul>
-      
-      <p>Questo costo va visto come <strong>investimento</strong>, non come spesa: i risparmi derivanti da ottimizzazione tempi, riduzione imprevisti e migliore gestione fornitori ripagano ampiamente il servizio.</p>
-
       <h2>Quando NON serve un referente unico</h2>
       <p>Per piccoli eventi semplici (es. presentazione aziendale con 20 persone, solo audio e slide) può bastare un singolo fornitore audio/video. La regia unificata diventa necessaria quando:</p>
       <ul>
         <li>Ci sono 3+ fornitori tecnici coinvolti</li>
         <li>L'evento dura più di 4 ore</li>
         <li>Serve coordinamento con catering, hostess, security</li>
-        <li>Il budget supera i 10.000€</li>
       </ul>
 
       <h2>Affida il tuo evento a chi sa gestirlo</h2>
