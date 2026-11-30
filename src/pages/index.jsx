@@ -49,6 +49,7 @@ export default function HomePage() {
           content="service AVL Milano, audio video luci eventi Milano, convention Milano, concerti live show Lombardia, stand fieristici Milano, noleggio AVL, preventivo service tecnico"
         />
         <link rel="canonical" href="https://www.gd-events.it/" />
+        <link rel="preload" as="image" href="/images/concert.webp" fetchPriority="high" />
         <meta property="og:type" content="website" />
         {/* E2: og:title allineato al title tag */}
         <meta property="og:title" content="Service AVL Milano | Audio Video Luci — GD Events" />

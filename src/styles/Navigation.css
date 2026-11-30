@@ -18,6 +18,7 @@
   gap: 3rem;
   white-space: nowrap;
   animation: ticker 32s linear infinite;
+  will-change: transform;
   font-family: var(--font-mono, 'Space Mono', monospace);
   font-size: 0.625rem;
   letter-spacing: var(--tracking-wider, 0.18em);
