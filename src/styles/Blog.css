@@ -2,14 +2,21 @@
   background: var(--gde-void, #070810);
 }
 
-.blog-grid {
-  max-width: none;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 32px;
+/* ── Carousel wrapper ───────────────────────────────── */
+.blog-carousel {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 36px;
 }
 
+/* ── Grid 3 colonne ─────────────────────────────────── */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ── Card ───────────────────────────────────────────── */
 .blog-card {
   background: rgba(117, 70, 232, 0.04);
   border: 1px solid rgba(117, 70, 232, 0.2);
@@ -18,9 +25,8 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
-  transition: all 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   min-height: 420px;
-  height: 100%;
 }
 
 .blog-card:hover {
@@ -84,10 +90,77 @@
   box-shadow: 0 0 20px rgba(117, 70, 232, 0.4);
 }
 
+/* ── Navigazione: frecce + dot ──────────────────────── */
+.blog-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.blog-nav__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(117, 70, 232, 0.35);
+  background: transparent;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s, opacity 0.18s;
+  flex-shrink: 0;
+}
+
+.blog-nav__arrow:hover:not(:disabled) {
+  background: var(--gde-accent, #7546E8);
+  border-color: var(--gde-accent, #7546E8);
+}
+
+.blog-nav__arrow:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.blog-nav__dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blog-nav__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(117, 70, 232, 0.3);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.18s, transform 0.18s;
+}
+
+.blog-nav__dot--active {
+  background: var(--gde-accent, #7546E8);
+  transform: scale(1.35);
+}
+
+.blog-nav__dot:hover:not(.blog-nav__dot--active) {
+  background: rgba(117, 70, 232, 0.6);
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 768px) {
   .blog-grid {
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 20px;
   }
 
   .blog-card {
