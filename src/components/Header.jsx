@@ -17,8 +17,8 @@ const Header = () => {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: prefersReducedMotion ? 0 : 0.12,
-        delayChildren:   prefersReducedMotion ? 0 : 0.3,
+        staggerChildren: prefersReducedMotion ? 0 : 0.07,
+        delayChildren:   prefersReducedMotion ? 0 : 0.1,
       },
     },
   };
