@@ -1,5 +1,6 @@
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { useInView } from 'react-intersection-observer';
 import { DURATION, EASE } from '../lib/motion';
 
@@ -31,7 +32,7 @@ const tcells = [
 ];
 
 const Services = () => {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   const cellVariants = {

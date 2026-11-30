@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { useInView } from 'react-intersection-observer';
 import { useRouter } from 'next/router';
 import { getBlogArticles } from '../data/blogData';
@@ -15,7 +16,7 @@ const CARDS_PER_PAGE = 3;
 
 const Blog = () => {
   const router = useRouter();
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
   const [page, setPage] = useState(0);
   const [direction, setDirection] = useState(1);

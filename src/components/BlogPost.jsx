@@ -1,13 +1,14 @@
 import React, { useEffect } from 'react';
 import { useRouter } from 'next/router';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { DURATION, EASE } from '../lib/motion';
 import Contact from './Contact';
 import Footer from './Footer';
 
 const BlogPost = ({ article }) => {
   const router = useRouter();
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
 
   /* A9: useEffect invece di useLayoutEffect — scroll non richiede esecuzione sincrona */
   useEffect(() => {

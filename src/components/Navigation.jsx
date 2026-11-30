@@ -1,8 +1,9 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/router';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,7 +11,7 @@ const Navigation = () => {
   const router = useRouter();
   const burgerRef = useRef(null);
   const menuRef = useRef(null);
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
 
   useEffect(() => {
     const isHome = router.pathname === '/';

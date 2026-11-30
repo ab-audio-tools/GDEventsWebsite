@@ -5,7 +5,8 @@
  */
 import React, { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/router';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { useInView } from 'react-intersection-observer';
 import emailjs from '@emailjs/browser';
 import { DURATION, EASE } from '../lib/motion';
@@ -78,7 +79,7 @@ const contactLines = [
 
 const Contact = () => {
   const router = useRouter();
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
   const formRef = useRef();
   const [isSubmitting, setIsSubmitting] = useState(false);

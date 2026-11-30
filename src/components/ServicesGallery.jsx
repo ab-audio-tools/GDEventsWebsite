@@ -1,6 +1,7 @@
 ﻿import React from 'react';
 import Link from 'next/link';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { useInView } from 'react-intersection-observer';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
@@ -19,7 +20,7 @@ const svcItems = [
 ];
 
 const ServicesGallery = () => {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.05 });
 
   return (

@@ -5,12 +5,13 @@
  * Note SEO: h1.visually-hidden mantiene il testo per crawler.
  */
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
 
 const Header = () => {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
 
   const containerVariants = {
     hidden: { opacity: 0 },

@@ -1,5 +1,6 @@
 ﻿import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useReducedMotionSafe } from '../lib/useReducedMotionSafe';
 import { getAssetPath } from '../utils/getAssetPath';
 import { DURATION, EASE } from '../lib/motion';
 
@@ -19,7 +20,7 @@ const clips = [
 const pad = (n) => (n < 10 ? '0' : '') + n;
 
 const Showreel = () => {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useReducedMotionSafe();
   const [isOpen, setIsOpen] = useState(false);
   const [idx, setIdx] = useState(0);
   const [progress, setProgress] = useState(0);
