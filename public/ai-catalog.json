@@ -1,0 +1,77 @@
+{
+  "schema": "https://ard.dev/schema/v1",
+  "name": "GD Events",
+  "description": "Service Audio Video Luci a Milano — convention, concerti, stand fieristici, illuminazione architetturale e installazioni fisse",
+  "url": "https://www.gd-events.it/",
+  "contact": {
+    "email": "info@gd-events.it",
+    "phone": "+39 02 49452872"
+  },
+  "resources": [
+    {
+      "name": "Homepage",
+      "url": "https://www.gd-events.it/",
+      "description": "Service AVL professionale a Milano per eventi, concerti e installazioni"
+    },
+    {
+      "name": "Convention",
+      "url": "https://www.gd-events.it/servizi/convention/",
+      "description": "Regia audio, video e luci per convention e meeting aziendali a Milano"
+    },
+    {
+      "name": "Stand fieristici",
+      "url": "https://www.gd-events.it/servizi/stand-fieristici/",
+      "description": "Stand fieristici con illuminazione LED, schermi e audio calibrati"
+    },
+    {
+      "name": "Concerti",
+      "url": "https://www.gd-events.it/servizi/concerti/",
+      "description": "Line array, luci motorizzate e video mapping per live show"
+    },
+    {
+      "name": "Illuminazione architetturale",
+      "url": "https://www.gd-events.it/servizi/illuminazione-architetturale/",
+      "description": "Progetti di illuminazione LED per facciate ed edifici"
+    },
+    {
+      "name": "Installazioni fisse",
+      "url": "https://www.gd-events.it/servizi/installazioni-fisse/",
+      "description": "Impianti audio, luci e video permanenti per sale conferenze e auditorium"
+    },
+    {
+      "name": "Produzione eventi",
+      "url": "https://www.gd-events.it/servizi/produzione-eventi/",
+      "description": "Regia tecnica completa con referente unico per audio, luci, video e fornitori"
+    },
+    {
+      "name": "Eventi aziendali",
+      "url": "https://www.gd-events.it/servizi/eventi-aziendali/",
+      "description": "Audio, luci e video per eventi aziendali e meeting corporate"
+    },
+    {
+      "name": "Teatro",
+      "url": "https://www.gd-events.it/servizi/teatro/",
+      "description": "Lighting design, regia audio e supporto tecnico per spettacoli"
+    },
+    {
+      "name": "Vetrine",
+      "url": "https://www.gd-events.it/servizi/vetrine/",
+      "description": "Illuminazione LED per vetrine retail con scenari programmabili"
+    },
+    {
+      "name": "Eventi privati",
+      "url": "https://www.gd-events.it/servizi/eventi-privati/",
+      "description": "Audio, luci e scenografie per matrimoni e cerimonie"
+    },
+    {
+      "name": "Blog",
+      "url": "https://www.gd-events.it/blog/",
+      "description": "Articoli tecnici e guide pratiche per organizzatori di eventi"
+    },
+    {
+      "name": "Modulo preventivo",
+      "url": "https://www.gd-events.it/#contact-form",
+      "description": "Richiesta preventivo con risposta entro 24 ore"
+    }
+  ]
+}
