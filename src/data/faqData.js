@@ -68,4 +68,12 @@ export const faqData = [
     question: 'Lavorate solo con agenzie di eventi o anche con clienti diretti?',
     answer: `Lavoriamo con entrambi: agenzie di eventi, production house, venue e aziende da un lato; privati, associazioni culturali e organizzatori indipendenti dall'altro. Che si tratti di una convention da mille persone o di un matrimonio intimo, ogni progetto riceve la stessa attenzione tecnica.`,
   },
+  {
+    question: `Cosa succede se un'attrezzatura si guasta durante l'evento?`,
+    answer: `La nostra attrezzatura è coperta da assicurazione specifica per il service tecnico. Lavoriamo sempre con ridondanze hardware sui componenti critici — console audio, trasmettitori wireless, server video — e portiamo in loco componenti di riserva. In oltre dieci anni di attività abbiamo sempre risolto ogni criticità senza interrompere l'evento.`,
+  },
+  {
+    question: 'Gestite anche il solo noleggio di attrezzature senza personale tecnico?',
+    answer: `No: ogni noleggio include i nostri tecnici specializzati. Non noleggiamo attrezzature AVL senza operatori perché la resa del sistema dipende dalla messa in opera, dalla calibrazione e dalla gestione live. Se cerchi solo materiale, possiamo indirizzarti a fornitori specializzati del settore.`,
+  },
 ];

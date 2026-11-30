@@ -75,6 +75,7 @@ export const servicesData = [
   {
     slug: 'stand-fieristici',
     name: 'Stand fieristici',
+    seoTitle: 'Stand Fieristici Milano | Illuminazione e Audio per Fiere — GD Events',
     category: 'Luce, audio e video per stand che fermano le persone',
     heroImage: '/images/stand_fiera.webp',
     alt: 'Allestimento tecnico stand fieristico con illuminazione professionale',
@@ -163,6 +164,7 @@ export const servicesData = [
   {
     slug: 'illuminazione-architetturale',
     name: 'Illuminazione architetturale',
+    seoTitle: 'Illuminazione Architetturale Milano | Lighting Design Facciate — GD Events',
     category: 'Luce per facciate, edifici storici e installazioni urbane',
     heroImage: '/images/illum_arch.webp',
     alt: 'Illuminazione architetturale su edificio storico con LED RGB',
@@ -237,6 +239,7 @@ export const servicesData = [
   {
     slug: 'produzione-eventi',
     name: 'Produzione eventi',
+    seoTitle: 'Produzione Eventi Milano | Regia Tecnica Audio Video Luci — GD Events',
     category: 'Regia tecnica completa per eventi aziendali e brand experience',
     heroImage: '/images/produzione_eventi.webp',
     alt: 'Regia tecnica eventi con sistema broadcast professionale',
@@ -270,6 +273,7 @@ export const servicesData = [
   {
     slug: 'eventi-aziendali',
     name: 'Eventi aziendali',
+    seoTitle: 'Service AVL per Eventi Aziendali Milano | Convention e Meeting — GD Events',
     category: 'Soluzioni tecniche per eventi corporate e format istituzionali',
     heroImage: '/images/eventi-aziendali-audience.webp',
     alt: 'Service audio video per evento aziendale corporate Milano',
@@ -378,6 +382,7 @@ export const servicesData = [
   {
     slug: 'eventi-privati',
     name: 'Eventi privati',
+    seoTitle: 'Audio e Luci per Matrimoni Milano | Service per Eventi Privati — GD Events',
     category: 'Allestimenti tecnici per matrimoni, feste e celebrazioni',
     heroImage: '/images/wedding-night.webp',
     alt: 'Service audio e luci per matrimoni ed eventi privati Milano',

@@ -45,6 +45,8 @@ export const defaultArticles = [
     excerpt:
       'Line array o diffusori compatti? Ecco i criteri tecnici per garantire copertura uniforme e chiarezza del parlato.',
     content: `
+      <a class="blog-cta" href="/servizi/eventi-aziendali/">Scopri il service per eventi aziendali →</a>
+
       <h2>L'audio è il 50% del successo di un evento</h2>
       <p>Quando organizzi una convention, un meeting o una presentazione aziendale, puoi avere le slide più belle del mondo e i contenuti più interessanti: se il pubblico non sente bene, l'evento fallisce. L'audio non è un dettaglio tecnico, è la spina dorsale della comunicazione.</p>
       
@@ -111,7 +113,9 @@ export const defaultArticles = [
 
       <h2>Vuoi un preventivo personalizzato?</h2>
       <p>Contattaci per un sopralluogo tecnico gratuito. Analizziamo la tua location, capiamo gli obiettivi dell'evento e ti proponiamo la soluzione audio più adatta al tuo budget.</p>
-      
+
+      <a class="blog-cta" href="/servizi/convention/">Richiedi un preventivo per la tua convention →</a>
+
     `,
     image: '/images/blog-audio-mixer.webp',
   },
@@ -125,6 +129,8 @@ export const defaultArticles = [
     excerpt:
       'Dall\'angolo di proiezione alla temperatura colore: le scelte che trasformano un edificio in un\'icona notturna.',
     content: `
+      <a class="blog-cta" href="/servizi/illuminazione-architetturale/">Scopri i nostri progetti di illuminazione →</a>
+
       <h2>Un edificio illuminato male è invisibile</h2>
       <p>L'illuminazione architettonica non è solo una questione estetica: è un investimento che valorizza patrimoni immobiliari, attira visitatori, racconta la storia di un luogo. Un palazzo storico, un hotel, un museo o una sede aziendale illuminati nel modo giusto diventano punti di riferimento urbani, aumentano la percezione di qualità e si distinguono dalla concorrenza.</p>
       
@@ -239,7 +245,9 @@ export const defaultArticles = [
 
       <h2>Trasforma il tuo edificio in un'icona</h2>
       <p>Contattaci per un sopralluogo tecnico e una proposta progettuale. Ti mostriamo come valorizzare la tua facciata con un investimento sostenibile e misurabile.</p>
-      
+
+      <a class="blog-cta" href="/servizi/illuminazione-architetturale/">Richiedi un sopralluogo tecnico gratuito →</a>
+
     `,
     image: '/images/blog-luci-architetturali.webp',
   },
@@ -253,6 +261,8 @@ export const defaultArticles = [
     excerpt:
       'Coordinare audio, luci, video e tempistiche riduce costi e imprevisti. Ecco come impostare la regia.',
     content: `
+      <a class="blog-cta" href="/servizi/produzione-eventi/">Scopri il servizio di produzione eventi →</a>
+
       <h2>Il problema degli eventi frammentati</h2>
       <p>Immagina questa scena: sei alla regia del tuo evento aziendale. Il fornitore audio dice che i microfoni sono pronti, ma il tecnico luci sta ancora programmando le scene. Il videomaker aspetta il via per lanciare il loop sugli schermi, ma manca il segnale dal computer. Lo scenografo chiede di spostare un diffusore perché copre un elemento decorativo. Il cliente chiede quando si parte.</p>
       
@@ -408,9 +418,229 @@ export const defaultArticles = [
       <p>Abbiamo coordinato oltre 300 eventi negli ultimi 5 anni, da convention aziendali a festival musicali. Sappiamo esattamente cosa serve per far funzionare tutto alla perfezione, senza sorprese.</p>
       
       <p>Contattaci per un incontro di consulenza gratuito: analizziamo il tuo evento e ti proponiamo la soluzione tecnica più efficace.</p>
-      
+
+      <a class="blog-cta" href="/servizi/produzione-eventi/">Richiedi una consulenza gratuita →</a>
+
     `,
     image: '/images/blog-regia-evento.webp',
+  },
+  {
+    id: '4',
+    slug: 'service-audio-luci-concerti-live-guida',
+    title: 'Service audio e luci per concerti live: cosa chiedere al fornitore (e cosa aspettarsi)',
+    date: '2026-11-30',
+    dateModified: '2026-11-30',
+    tag: 'Concerti',
+    excerpt:
+      'Line array, monitor, luci motorizzate e video: la guida tecnica per organizzatori di live show, club e festival.',
+    content: `
+      <a class="blog-cta" href="/servizi/concerti/">Scopri il service per concerti live →</a>
+
+      <h2>Perché il service per un concerto è diverso da qualsiasi altro evento</h2>
+      <p>Un concerto non è una convention con musica di sottofondo. È un evento dove l'impianto tecnico è il prodotto stesso — il pubblico non viene per vedere le slide, viene per sentire e vedere lo show. Se l'audio è piatto o le luci sono spente nei momenti chiave, non c'è contenuto che salvi la serata.</p>
+      <p>Questo rende la scelta del service tecnico una decisione critica, non accessoria.</p>
+
+      <img class="blog-inline-img" src="/images/concert.webp" alt="Concerto live open air con impianto audio line array e luci motorizzate" loading="lazy" />
+
+      <h2>Il sistema audio di un live show: FOH, monitor e come si dimensiona</h2>
+
+      <h3>FOH e monitor: due sistemi separati</h3>
+      <p>Ogni concerto professionale lavora con due impianti audio indipendenti. Il FOH (Front of House) è quello che sente il pubblico: diffusori puntati verso la platea, gestiti dal FOH engineer in consolle. I monitor sono i diffusori sul palco, puntati verso i musicisti: ogni artista sente il mix che vuole nel suo cuneo — spesso completamente diverso da quello in sala.</p>
+      <p>Se il fornitore dice che "fa tutto un tecnico solo", è un campanello d'allarme per eventi sopra i 200 posti.</p>
+
+      <h3>Come si dimensiona un line array</h3>
+      <p>Un line array non si sceglie a catalogo, si calcola. I parametri sono la capienza della venue, la profondità della platea, l'altezza del soffitto (o cielo aperto) e il tempo di riverberazione. 6 box per lato coprono 300 persone in un club; per un festival da 3.000 servono configurazioni da 12–16 elementi con subwoofer cardioidali.</p>
+      <p>Un fornitore serio porta questi calcoli prima dell'evento, non il giorno del soundcheck.</p>
+
+      <h3>Rider tecnico: il documento che determina la qualità del soundcheck</h3>
+      <p>Il rider tecnico è il documento che l'artista invia al service settimane prima. Contiene lo schema dei canali audio, la posizione preferita dei monitor, il numero di canali wireless, le specifiche delle console. Chi non lo richiede, o lo ignora, genera attriti con la produzione artistica e ritardi nel soundcheck che non si recuperano.</p>
+
+      <img class="blog-inline-img" src="/images/blog-audio-mixer.webp" alt="Regia audio FOH per concerto live con console digitale" loading="lazy" />
+
+      <h2>Luci per un live show: wash, spot e beam</h2>
+      <p>Tre categorie di fixture, tre funzioni distinte:</p>
+      <ul>
+        <li><strong>Wash:</strong> illuminazione diffusa di palco e artisti, crea l'atmosfera cromatica di base</li>
+        <li><strong>Spot:</strong> luce concentrata con ottica precisa, segue il frontman, cambia gobos</li>
+        <li><strong>Beam:</strong> fascio stretto ad alto impatto visivo, crea i raggi che escono dalla scena verso il pubblico</li>
+      </ul>
+      <p>Un live show con solo wash è piatto. Con solo beam è caotico. Il lighting designer li bilancia secondo la struttura musicale.</p>
+
+      <h3>Haze machine: perché si usa</h3>
+      <p>L'haze — nebbia leggera e uniforme — rende visibili i fasci di luce in aria. Senza haze, i beam non si vedono e le luci sembrano meno potenti di quello che sono. Va dosato: troppo haze riduce la visibilità e può attivare i rilevatori antincendio nelle venue coperte. Un service esperto coordina con la venue sull'uso degli smoke detector prima dell'evento.</p>
+
+      <h3>Pre-programmato vs live</h3>
+      <p>Alcuni lighting designer programmano scene complete legate alla scaletta e le richiamano in sequenza. Altri lavorano a mano in tempo reale. La maggior parte fa un mix: struttura predefinita, interventi live nei momenti chiave. Per tour con scalette fisse si usa il primo approccio; per concerti con setlist variabile, il secondo.</p>
+
+      <img class="blog-inline-img" src="/images/concerti-led-wall.webp" alt="LED wall e luci motorizzate durante un live show" loading="lazy" />
+
+      <h2>Video: quando ha senso un LED wall</h2>
+
+      <h3>IMAG: il live sullo schermo</h3>
+      <p>IMAG (Image Magnification) significa mostrare sugli schermi laterali le riprese in tempo reale dei musicisti. Diventa necessario quando il pubblico supera i 500 posti e le file posteriori non vedono il palco da vicino. Richiede almeno due telecamere, uno switcher video e un operatore di regia dedicato.</p>
+
+      <h3>LED wall vs proiezione</h3>
+      <p>Nelle venue con luce ambientale alta — outdoor, o serate con ancora luce — la proiezione è impraticabile: le immagini diventano invisibili. Un LED wall con luminosità da 1.000–2.000 nit regge anche in condizioni difficili. Per indoor in oscurità, la proiezione è ancora competitiva sul costo.</p>
+
+      <h2>Logistica: cosa succede prima che il pubblico entri</h2>
+
+      <h3>Load-in e soundcheck: i tempi reali</h3>
+      <p>Un concerto medio con line array, luci motorizzate e video richiede 3–4 ore di montaggio strutture e cablaggio, più 1–2 ore di soundcheck artisti. Chi promette di fare tutto in 90 minuti sta tagliando da qualche parte — di solito sulle prove con i musicisti.</p>
+
+      <h3>Stage plot e input list</h3>
+      <p>Lo stage plot descrive la posizione di ogni strumento sul palco. L'input list elenca ogni canale audio con il tipo di microfono o DI box necessario. Sono documenti standard che ogni artista o manager fornisce. Se il tuo service non li richiede in anticipo, non sta pianificando.</p>
+
+      <h2>4 segnali che il service che stai considerando non è all'altezza</h2>
+      <ul>
+        <li>Non richiedono un input list in anticipo — portano quello che hanno e "si adattano"</li>
+        <li>Nessun backup console — se la consolle audio si blocca a metà concerto, l'alternativa deve esistere</li>
+        <li>Un solo tecnico per audio e luci — praticabile su eventi sotto i 100 posti, problematico sopra</li>
+        <li>Nessun sopralluogo — un service serio visita la venue prima del montaggio, anche per un club</li>
+      </ul>
+
+      <p>Hai un live in programma? Raccontaci la venue, la capienza e il genere musicale: ti proponiamo l'impianto giusto.</p>
+
+      <a class="blog-cta" href="/servizi/concerti/">Richiedi un preventivo per il tuo concerto →</a>
+    `,
+    image: '/images/concerti-open-air.webp',
+  },
+  {
+    id: '5',
+    slug: 'stand-fieristico-domande-service-tecnico',
+    title: 'Stand fieristico: le 5 domande da fare al service tecnico prima della fiera',
+    date: '2026-11-25',
+    dateModified: '2026-11-30',
+    tag: 'Fiere',
+    excerpt:
+      'Luce sbagliata, audio invadente, schermi illeggibili: come evitarli scegliendo il fornitore giusto.',
+    content: `
+      <a class="blog-cta" href="/servizi/stand-fieristici/">Scopri il service per stand fieristici →</a>
+
+      <h2>Perché la parte tecnica può distruggere un ottimo stand</h2>
+      <p>Hai investito mesi nel design dello stand, nel briefing commerciale, nel materiale da portare. Poi arrivi in fiera e scopri che le luci lavano tutto il prodotto nello stesso tono piatto, l'audio disturba lo stand accanto e lo schermo è illeggibile perché il padiglione è inondato di luce zenitale.</p>
+      <p>Questi non sono problemi di sfortuna. Sono problemi di scelta del fornitore.</p>
+
+      <h2>Domanda 1: Avete esperienza con location simili alla nostra?</h2>
+      <p>Spazi espositivi grandi, padiglioni con luce zenitale intensa, stand aperti su tre lati, strutture temporanee su pavimento in resina: non tutti i contesti fieristici si gestiscono allo stesso modo.</p>
+      <p>Un fornitore con esperienza su stand di dimensioni e format simili al tuo ha già risolto i problemi che tu stai per incontrare. Uno che viene da eventi completamente diversi li scopre durante il montaggio.</p>
+
+      <h2>Domanda 2: Come gestite l'illuminazione con la luce ambientale del padiglione?</h2>
+      <p>I padiglioni fieristici hanno luce zenitale intensa — spesso tra 500 e 1.000 lux. Se il tuo sistema di illuminazione non supera quel livello sull'oggetto esposto, la luce di accento sparisce e il prodotto si appiattisce.</p>
+      <p>Le variabili da gestire sono tre:</p>
+      <ul>
+        <li><strong>Rapporto di contrasto:</strong> la luce di accento deve essere almeno 3–5 volte più intensa della luce ambiente per creare separazione visiva</li>
+        <li><strong>Temperatura colore:</strong> 3.000K per tessuti e materiali caldi, 4.000–4.500K per metalli, vetro, tecnologia</li>
+        <li><strong>Ottica del proiettore:</strong> angoli stretti (8°–15°) per prodotti singoli, angoli medi (25°–36°) per superfici più ampie</li>
+      </ul>
+      <p>Un fornitore che porta strip LED da cantiere per illuminare prodotti di design non ha capito di cosa si tratta.</p>
+
+
+
+      <h2>Domanda 3: Qual è il piano per l'audio senza disturbare gli stand vicini?</h2>
+      <p>Le fiere hanno regolamenti sul livello massimo SPL misurabile al bordo dello stand — spesso 70–75 dB(A). Superarli porta a un avvertimento; reiterare porta allo spegnimento forzato dell'impianto.</p>
+      <p>Le soluzioni esistono: diffusori a colonna con beam steering verticale, che concentrano il suono in basso senza dispersione laterale; sistemi directional audio per applicazioni specifiche; configurazioni cardioidali per limitare la propagazione sul retro.</p>
+      <p>La domanda pratica: <em>Che tipo di diffusori usate per gli stand? Come gestite il livello ai bordi?</em> Chi risponde con "regoliamo il volume" non ha una soluzione, ha un'intenzione.</p>
+
+      <h2>Domanda 4: Come si aggiornano i contenuti video durante la fiera?</h2>
+      <p>Uno schermo che manda in loop lo stesso video per quattro giorni di fiera è uno schermo che nessuno guarda dal secondo giorno in poi.</p>
+      <p>Chiarisci subito:</p>
+      <ul>
+        <li>Chi aggiorna i contenuti e come — da tablet in autonomia, via USB, o solo con il tecnico in loco?</li>
+        <li>I contenuti sono pre-caricati offline o serve connessione internet (inaffidabile in molti padiglioni)?</li>
+        <li>Se vuoi modificare qualcosa il giorno due, quanto tempo serve e quanto costa?</li>
+      </ul>
+      <p>Un sistema gestibile in autonomia dal tuo personale commerciale vale la complessità aggiuntiva in fase di setup.</p>
+
+      <img class="blog-inline-img" src="/images/convention-studio.webp" alt="Allestimento video e schermi per stand fieristico con contenuti brandizzati" loading="lazy" />
+
+      <h2>Domanda 5: Cosa è incluso nell'assistenza durante i giorni di fiera?</h2>
+      <p>La distinzione che conta non è quante ore lavorano il giorno del montaggio — è cosa succede se qualcosa si rompe il giorno due mentre la fiera è aperta.</p>
+      <p>Tre scenari con risposte diverse:</p>
+      <ul>
+        <li><strong>Noleggio puro:</strong> l'attrezzatura è tua per quei giorni, i problemi sono tuoi</li>
+        <li><strong>Montaggio e smontaggio inclusi, assistenza no:</strong> se una testa cade, chiami e aspetti</li>
+        <li><strong>Servizio con reperibilità:</strong> il tecnico è raggiungibile e, se necessario, interviene entro tempi definiti</li>
+      </ul>
+      <p>Per uno stand che rappresenta il brand dell'azienda in un contesto competitivo, la terza opzione non è un lusso.</p>
+
+      <h2>La differenza tra illuminazione da fiera e illuminazione da negozio</h2>
+      <p>Non si tratta della stessa cosa. In un punto vendita l'obiettivo è creare atmosfera continua. In fiera l'obiettivo è attirare attenzione dall'esterno dello stand in pochi secondi, in competizione con decine di espositori vicini.</p>
+      <p>Questo richiede fixture con apertura più stretta, posizionamento più aggressivo, contrasto più alto. Una strip LED perimetrale fa luce; non fa guardare.</p>
+
+      <p>Hai una fiera in programma? Raccontaci dimensioni dello stand, tipo di prodotto esposto e location: ti proponiamo la soluzione tecnica più adatta.</p>
+
+      <a class="blog-cta" href="/servizi/stand-fieristici/">Richiedi un preventivo per il tuo stand →</a>
+    `,
+    image: '/images/stand_fiera.webp',
+  },
+  {
+    id: '6',
+    slug: 'audio-luci-matrimonio-guida-tecnica',
+    title: 'Matrimonio in villa: guida tecnica all\'audio e alle luci per cerimonia e ricevimento',
+    date: '2026-11-20',
+    dateModified: '2026-11-30',
+    tag: 'Matrimoni',
+    excerpt:
+      'Dall\'audio per gli speech alla luce per il ballo: come scegliere il service tecnico senza rovinare l\'atmosfera.',
+    content: `
+      <a class="blog-cta" href="/servizi/eventi-privati/">Scopri il service per eventi privati →</a>
+
+      <h2>Il service tecnico a un matrimonio: invisibile ma essenziale</h2>
+      <p>La differenza tra un matrimonio dove tutto scorre e uno dove si percepisce qualcosa che non va è quasi sempre tecnica. Un microfono che fischia durante gli speech, una musica troppo alta che copre le conversazioni a cena, luci uguali dall'aperitivo al ballo: non rovinano il ricordo, ma lo appesantiscono.</p>
+      <p>La parte tecnica non deve farsi notare. Per non farsi notare, deve essere progettata.</p>
+
+      <h2>Cerimonia: audio per gli speech</h2>
+
+      <h3>Microfono per chi officia e per gli sposi</h3>
+      <p>Il lavalier — il microfono a clip sul bavero — è la scelta standard per chi officia e per gli sposi durante il rito. Dà le mani libere, non è visibile nelle foto frontali, funziona anche quando chi parla abbassa la testa o si gira.</p>
+      <p>Il palmare è un'alternativa per chi legge da un foglio o preferisce gestire il microfono in prima persona. Richiede più coordinamento logistico ma dà più controllo a chi parla.</p>
+
+      <h3>Audio outdoor: le variabili che cambiano tutto</h3>
+      <p>Una cerimonia all'aperto ha condizioni acustiche opposte a quelle di una sala: nessuna riflessione, dispersione del suono, vento che può creare rumori sul microfono e variare la pressione sonora percepita.</p>
+      <p>Le soluzioni: diffusori orientati sulla platea con angolo stretto per limitare la dispersione laterale, monitoraggio del livello in tempo reale durante la cerimonia. Non basta alzare il volume.</p>
+
+      <img class="blog-inline-img" src="/images/wedding-panorama.webp" alt="Cerimonia matrimonio in villa con allestimento audio e luci" loading="lazy" />
+
+      <h2>Cocktail e cena: la musica al volume giusto</h2>
+      <p>La musica durante la cena deve essere presente, non protagonista. Il parametro è semplice: i commensali si sentono parlare senza alzare la voce.</p>
+      <p>Il problema è che la sala suona diversamente vuota e piena. Durante il soundcheck del pomeriggio il volume sembra giusto; quando arrivano 120 persone, l'assorbimento acustico cambia e quello che sembrava equilibrato diventa troppo basso. Un tecnico esperto calibra tenendo conto di questo — non imposta un livello fisso e lascia girare.</p>
+
+      <h2>Ballo: quando serve un sistema audio vero</h2>
+
+      <h3>Subwoofer: sì o no?</h3>
+      <p>Dipende dalla location e da cosa succede fuori. Per una villa con vicini a distanza ravvicinata o con ordinanze comunali sul rumore notturno, un subwoofer che spinge sotto gli 80 Hz è il modo più rapido per ricevere un intervento. Per una location isolata con spazio esterno ampio, è quello che dà al ballo la fisicità che si sente nel petto.</p>
+      <p>Verifica prima della serata: qual è il limite di orario per la musica amplificata? C'è un livello SPL massimo indicato dalla location o dal comune?</p>
+
+      <h3>Protezione dell'impianto outdoor notturno</h3>
+      <p>La condensa notturna — specialmente in estate, tra le 2 e le 4 — può danneggiare diffusori non progettati per l'esterno. Per balli outdoor in notturna: fixture e diffusori con certificazione IP adeguata, copertura dei rack in caso di umidità, piano di rientro rapido se cambia il meteo.</p>
+
+      <h2>Le luci che cambiano con la serata</h2>
+      <p>Un matrimonio ha tre momenti luminosi completamente diversi. Gestirli con un'unica impostazione è la scelta più comune — e quella che si nota di più.</p>
+
+      <h3>Cena</h3>
+      <p>Luce calda, bassa intensità, non diretta sui tavoli. L'obiettivo è creare un'atmosfera soffusa che valorizzi la sala senza distrarre. Uplighting perimetrale sulle pareti, eventuale luce d'accento sui centrotavola se la location lo richiede.</p>
+
+      <h3>Primo ballo</h3>
+      <p>È il momento dove la coppia è al centro. Uno spot dedicato — un proiettore motorizzato o un follow spot tradizionale — separa gli sposi dallo sfondo e crea il frame visivo che tutti fotografano. Il resto della sala rimane in penombra.</p>
+
+      <h3>Ballo collettivo</h3>
+      <p>Cambio di registro: colori più saturi, wash dinamici, effetti ritmici se il genere musicale lo supporta. L'obiettivo non è trasformare la location in una discoteca — è dare energia senza snaturare il contesto.</p>
+
+      <img class="blog-inline-img" src="/images/privati-audio.webp" alt="Impianto audio per ballo matrimonio con service tecnico" loading="lazy" />
+
+      <h2>Cosa chiedere al service prima di firmare</h2>
+      <ul>
+        <li>Il sopralluogo in location è incluso, o viene fatturato separatamente?</li>
+        <li>C'è un tecnico dedicato per tutta la durata della serata, dall'allestimento al termine del ballo?</li>
+        <li>Se un componente si guasta durante l'evento, qual è il piano?</li>
+        <li>Avete già lavorato in questa location o in location simili per dimensioni e tipo di spazio?</li>
+      </ul>
+
+      <p>Raccontaci la location, la data e il numero di ospiti: ti proponiamo l'allestimento tecnico più adatto.</p>
+
+      <a class="blog-cta" href="/servizi/eventi-privati/">Richiedi un preventivo per il tuo evento privato →</a>
+    `,
+    image: '/images/wedding-night.webp',
   },
 ];
 

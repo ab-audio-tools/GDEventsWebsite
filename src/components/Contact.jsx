@@ -88,6 +88,7 @@ const Contact = () => {
     name:        '',
     email:       '',
     service:     '',
+    event_date:  '',
     message:     '',
   });
 
@@ -122,7 +123,7 @@ const Contact = () => {
         email:      formData.email,
         title:      formData.service,
         message:    formData.message,
-        data_evento: formData.service,
+        data_evento: formData.event_date,
       }, publicKey);
 
       const clientEmail = formData.email?.trim();
@@ -136,7 +137,7 @@ const Contact = () => {
         } catch (_) {}
       }
 
-      setFormData({ name: '', email: '', service: '', message: '' });
+      setFormData({ name: '', email: '', service: '', event_date: '', message: '' });
       router.push('/grazie');
     } catch (err) {
       console.error('Email send error:', err);
@@ -262,8 +263,23 @@ const Contact = () => {
             </div>
 
             <div className="field">
+              <label htmlFor="ct-event-date">
+                <span className="fnum">04</span>Data dell&apos;evento
+              </label>
+              <input
+                id="ct-event-date"
+                name="event_date"
+                type="text"
+                placeholder="Es: 15 marzo 2025"
+                value={formData.event_date}
+                onChange={handleChange}
+                autoComplete="off"
+              />
+            </div>
+
+            <div className="field">
               <label htmlFor="ct-message">
-                <span className="fnum">04</span>Messaggio
+                <span className="fnum">05</span>Messaggio
               </label>
               <textarea
                 id="ct-message"
